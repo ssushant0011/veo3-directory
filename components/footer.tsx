@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 import { Video, Github, Mail } from 'lucide-react';
 
 const footerLinks = [

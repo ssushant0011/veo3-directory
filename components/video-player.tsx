@@ -1,8 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from 'react';
-import { useRouter } from 'next/navigation';
-import Image from 'next/image';
+import { useRouter } from '@/i18n/navigation';
 import { motion, AnimatePresence } from '@/lib/motion';
 import { formatViewCount } from '@/lib/utils';
 import { ChevronUp, ChevronDown, Calendar, ThumbsUp, User } from 'lucide-react';

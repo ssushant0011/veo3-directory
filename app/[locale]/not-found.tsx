@@ -1,6 +1,6 @@
 "use client";
 
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 import { motion } from '@/lib/motion';
 import { Button } from '@/components/ui/button';
 import { Home, Video } from 'lucide-react';
