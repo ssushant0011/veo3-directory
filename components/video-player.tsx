@@ -1,0 +1,244 @@
+"use client";
+
+import { useState, useEffect, useRef } from 'react';
+import { useRouter } from 'next/navigation';
+import Image from 'next/image';
+import { motion, AnimatePresence } from '@/lib/motion';
+import { formatViewCount } from '@/lib/utils';
+import { ChevronUp, ChevronDown, Calendar, ThumbsUp, User } from 'lucide-react';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+import { getVideoById, getRelatedVideos } from '@/lib/data';
+import type { Video } from '@/types/video';
+
+type VideoPlayerProps = {
+  videoId: string;
+};
+
+export default function VideoPlayer({ videoId }: VideoPlayerProps) {
+  const router = useRouter();
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [video, setVideo] = useState<Video | undefined>(getVideoById(videoId));
+  const [relatedVideos, setRelatedVideos] = useState<Video[]>([]);
+  const [touchStart, setTouchStart] = useState<number | null>(null);
+  const [touchEnd, setTouchEnd] = useState<number | null>(null);
+  const [swiping, setSwiping] = useState(false);
+  const [swipeDirection, setSwipeDirection] = useState<'up' | 'down' | null>(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  
+  // Set up related videos and current video index
+  useEffect(() => {
+    if (video) {
+      const allVideos = [video, ...getRelatedVideos(video.id)];
+      setRelatedVideos(allVideos);
+      setCurrentIndex(0);
+    }
+  }, [video, videoId]);
+  
+  // Handle URL changes when navigating videos
+  useEffect(() => {
+    if (relatedVideos.length > 0 && currentIndex >= 0 && currentIndex < relatedVideos.length) {
+      const currentVideo = relatedVideos[currentIndex];
+      if (currentVideo.id !== videoId) {
+        router.replace(`/video/${currentVideo.id}`, { scroll: false });
+      }
+    }
+  }, [currentIndex, relatedVideos, router, videoId]);
+  
+  // Format date
+  const formatDate = (dateString: string) => {
+    return new Date(dateString).toLocaleDateString('zh-CN', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric'
+    });
+  };
+  
+  // Touch event handlers
+  const handleTouchStart = (e: React.TouchEvent) => {
+    setTouchStart(e.targetTouches[0].clientY);
+    setTouchEnd(null);
+    setSwiping(true);
+  };
+  
+  const handleTouchMove = (e: React.TouchEvent) => {
+    setTouchEnd(e.targetTouches[0].clientY);
+    
+    if (touchStart && touchEnd) {
+      const diff = touchStart - touchEnd;
+      if (diff > 50) {
+        setSwipeDirection('up');
+      } else if (diff < -50) {
+        setSwipeDirection('down');
+      } else {
+        setSwipeDirection(null);
+      }
+    }
+  };
+  
+  const handleTouchEnd = () => {
+    if (!touchStart || !touchEnd) return;
+    
+    const diff = touchStart - touchEnd;
+    const minSwipeDistance = 100;
+    
+    if (diff > minSwipeDistance && currentIndex < relatedVideos.length - 1) {
+      // Swipe up - next video
+      setCurrentIndex(prevIndex => prevIndex + 1);
+    } else if (diff < -minSwipeDistance && currentIndex > 0) {
+      // Swipe down - previous video
+      setCurrentIndex(prevIndex => prevIndex - 1);
+    }
+    
+    setTouchStart(null);
+    setTouchEnd(null);
+    setSwiping(false);
+    setSwipeDirection(null);
+  };
+  
+  // Navigation buttons
+  const handlePrevVideo = () => {
+    if (currentIndex > 0) {
+      setCurrentIndex(prevIndex => prevIndex - 1);
+    }
+  };
+  
+  const handleNextVideo = () => {
+    if (currentIndex < relatedVideos.length - 1) {
+      setCurrentIndex(prevIndex => prevIndex + 1);
+    }
+  };
+  
+  if (!video || relatedVideos.length === 0) {
+    return <div className="container py-20">加载中...</div>;
+  }
+  
+  const currentVideo = relatedVideos[currentIndex];
+  
+  return (
+    <div 
+      ref={containerRef}
+      className="swipe-container bg-background"
+      onTouchStart={handleTouchStart}
+      onTouchMove={handleTouchMove}
+      onTouchEnd={handleTouchEnd}
+    >
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={currentVideo.id}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.3 }}
+          className="h-full flex flex-col"
+        >
+          <div className="relative flex-1 flex items-center justify-center bg-black">
+            <video
+              src={currentVideo.videoUrl}
+              poster={currentVideo.thumbnailUrl}
+              controls
+              autoPlay
+              playsInline
+              className="max-h-full max-w-full"
+            />
+          </div>
+          
+          <div className="relative z-10 bg-background border-t">
+            <div className="container py-6 space-y-4">
+              <div className="flex items-start justify-between gap-4">
+                <div className="space-y-2 flex-1">
+                  <h1 className="font-noto-serif text-2xl font-bold text-balance">
+                    {currentVideo.title}
+                  </h1>
+                  
+                  <div className="flex flex-wrap gap-2">
+                    {currentVideo.tags.map(tag => (
+                      <Badge key={tag.id} variant="secondary" className="text-xs">
+                        {tag.name}
+                      </Badge>
+                    ))}
+                  </div>
+                </div>
+                
+                <div className="flex items-center gap-2">
+                  <Button
+                    variant="outline"
+                    size="icon"
+                    onClick={handlePrevVideo}
+                    disabled={currentIndex === 0}
+                    className="rounded-full"
+                  >
+                    <ChevronUp className="h-4 w-4" />
+                    <span className="sr-only">上一个视频</span>
+                  </Button>
+                  
+                  <Button
+                    variant="outline"
+                    size="icon"
+                    onClick={handleNextVideo}
+                    disabled={currentIndex === relatedVideos.length - 1}
+                    className="rounded-full"
+                  >
+                    <ChevronDown className="h-4 w-4" />
+                    <span className="sr-only">下一个视频</span>
+                  </Button>
+                </div>
+              </div>
+              
+              <div className="flex items-center space-x-4">
+                <Avatar className="h-10 w-10 border">
+                  <AvatarImage src={currentVideo.author.avatarUrl} alt={currentVideo.author.name} />
+                  <AvatarFallback><User className="h-5 w-5" /></AvatarFallback>
+                </Avatar>
+                
+                <div>
+                  <p className="font-medium">{currentVideo.author.name}</p>
+                  <p className="text-sm text-muted-foreground">创作者</p>
+                </div>
+              </div>
+              
+              <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
+                <div className="flex items-center space-x-1">
+                  <Calendar className="h-4 w-4" />
+                  <span>{formatDate(currentVideo.createdAt)}</span>
+                </div>
+                
+                <div className="flex items-center space-x-1">
+                  <ThumbsUp className="h-4 w-4" />
+                  <span>{currentVideo.likes.toLocaleString()} 喜欢</span>
+                </div>
+                
+                <div>
+                  <span>{formatViewCount(currentVideo.views)}</span>
+                </div>
+              </div>
+              
+              <p className="text-muted-foreground">
+                {currentVideo.description}
+              </p>
+            </div>
+          </div>
+        </motion.div>
+      </AnimatePresence>
+      
+      {/* Swipe indicators */}
+      {swiping && swipeDirection === 'up' && (
+        <div className="fixed top-1/2 right-4 transform -translate-y-1/2 bg-background/80 backdrop-blur-sm p-2 rounded-full shadow-lg">
+          <ChevronDown className="h-6 w-6 text-muted-foreground" />
+        </div>
+      )}
+      
+      {swiping && swipeDirection === 'down' && (
+        <div className="fixed top-1/2 right-4 transform -translate-y-1/2 bg-background/80 backdrop-blur-sm p-2 rounded-full shadow-lg">
+          <ChevronUp className="h-6 w-6 text-muted-foreground" />
+        </div>
+      )}
+      
+      {/* Navigation hint */}
+      <div className="fixed bottom-4 left-1/2 transform -translate-x-1/2 bg-background/80 backdrop-blur-sm px-4 py-2 rounded-full shadow-lg text-sm text-muted-foreground">
+        <span>上下滑动切换视频</span>
+      </div>
+    </div>
+  );
+}
