@@ -98,5 +98,54 @@
     "title": "頁面未找到",
     "description": "您請求的頁面不存在或已被移除。",
     "backToHome": "返回首頁"
+  },
+  "copyright": {
+    "metadata": {
+      "title": "版權聲明 - Veo3.Directory",
+      "description": "了解我們的版權政策以及我們如何保護知識產權。",
+      "ogTitle": "版權聲明 - Veo3.Directory",
+      "ogDescription": "了解我們的版權政策以及我們如何保護知識產權。",
+      "twitterTitle": "版權聲明 - Veo3.Directory",
+      "twitterDescription": "了解我們的版權政策以及我們如何保護知識產權。"
+    },
+    "title": "版權聲明",
+    "lastUpdated": "最後更新：{date}",
+    "sections": {
+      "protection": {
+        "title": "1. 版權保護",
+        "content": "本網站包含的所有內容，如文本、圖形、徽標、按鈕圖標、圖片、音頻片段、數字下載、數據彙編和軟件，均為 VEO3.Directory 或其內容供應商的財產，受國際版權法保護。"
+      },
+      "use": {
+        "title": "2. 內容使用",
+        "content": "本網站所有內容的彙編是 VEO3.Directory 的專有財產，受國際版權法保護。本網站使用的所有軟件均為 VEO3.Directory 或其軟件供應商的財產，受國際版權法保護。"
+      },
+      "userContent": {
+        "title": "3. 用戶內容",
+        "content": "通過在 VEO3.Directory 上發布內容，您授予我們使用、修改、公開表演、公開展示、複製和分發此類內容的權利。"
+      },
+      "infringement": {
+        "title": "4. 版權侵權",
+        "content": "如果您認為您的作品被以構成版權侵權的方式複製，請通過以下信息聯繫 contact@veo3.directory：",
+        "items": [
+          "您聲稱被侵權的版權作品的描述",
+          "您聲稱侵權的材料在網站上的位置描述",
+          "您的聯繫信息",
+          "聲明您善意地認為爭議使用未經版權所有者授權",
+          "聲明您通知中的信息準確，並且您是版權所有者或有權代表版權所有者行事"
+        ]
+      },
+      "fairUse": {
+        "title": "5. 合理使用",
+        "content": "本網站可能包含版權材料，其使用並非總是得到版權所有者的特別授權。我們提供此類材料是為了促進對環境、政治、人權、經濟、民主、科學和社會正義等問題的理解。"
+      },
+      "changes": {
+        "title": "6. 版權聲明變更",
+        "content": "我們可能會不時更新我們的版權聲明。我們將在本頁面上發布新的版權聲明來通知您任何變更。"
+      },
+      "contact": {
+        "title": "7. 聯繫我們",
+        "content": "如果您對本版權聲明有任何疑問，請通過 contact@veo3.directory 聯繫我們。"
+      }
+    }
   }
 }

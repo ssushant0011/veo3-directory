@@ -98,5 +98,54 @@
     "title": "页面未找到",
     "description": "您请求的页面不存在或已被移除。",
     "backToHome": "返回首页"
+  },
+  "copyright": {
+    "metadata": {
+      "title": "版权声明 - Veo3.Directory",
+      "description": "了解我们的版权政策以及我们如何保护知识产权。",
+      "ogTitle": "版权声明 - Veo3.Directory",
+      "ogDescription": "了解我们的版权政策以及我们如何保护知识产权。",
+      "twitterTitle": "版权声明 - Veo3.Directory",
+      "twitterDescription": "了解我们的版权政策以及我们如何保护知识产权。"
+    },
+    "title": "版权声明",
+    "lastUpdated": "最后更新：{date}",
+    "sections": {
+      "protection": {
+        "title": "1. 版权保护",
+        "content": "本网站包含的所有内容，如文本、图形、徽标、按钮图标、图片、音频片段、数字下载、数据汇编和软件，均为 VEO3.Directory 或其内容供应商的财产，受国际版权法保护。"
+      },
+      "use": {
+        "title": "2. 内容使用",
+        "content": "本网站所有内容的汇编是 VEO3.Directory 的专有财产，受国际版权法保护。本网站使用的所有软件均为 VEO3.Directory 或其软件供应商的财产，受国际版权法保护。"
+      },
+      "userContent": {
+        "title": "3. 用户内容",
+        "content": "通过在 VEO3.Directory 上发布内容，您授予我们使用、修改、公开表演、公开展示、复制和分发此类内容的权利。"
+      },
+      "infringement": {
+        "title": "4. 版权侵权",
+        "content": "如果您认为您的作品被以构成版权侵权的方式复制，请通过以下信息联系 contact@veo3.directory：",
+        "items": [
+          "您声称被侵权的版权作品的描述",
+          "您声称侵权的材料在网站上的位置描述",
+          "您的联系信息",
+          "声明您善意地认为争议使用未经版权所有者授权",
+          "声明您通知中的信息准确，并且您是版权所有者或有权代表版权所有者行事"
+        ]
+      },
+      "fairUse": {
+        "title": "5. 合理使用",
+        "content": "本网站可能包含版权材料，其使用并非总是得到版权所有者的特别授权。我们提供此类材料是为了促进对环境、政治、人权、经济、民主、科学和社会正义等问题的理解。"
+      },
+      "changes": {
+        "title": "6. 版权声明变更",
+        "content": "我们可能会不时更新我们的版权声明。我们将在本页面上发布新的版权声明来通知您任何变更。"
+      },
+      "contact": {
+        "title": "7. 联系我们",
+        "content": "如果您对本版权声明有任何疑问，请通过 contact@veo3.directory 联系我们。"
+      }
+    }
   }
 }

@@ -94,5 +94,54 @@
     "title": "Page Not Found",
     "description": "The page you requested does not exist or has been removed.",
     "backToHome": "Back to Home"
+  },
+  "copyright": {
+    "metadata": {
+      "title": "Copyright Notice - Veo3.Directory",
+      "description": "Learn about our copyright policies and how we protect intellectual property rights.",
+      "ogTitle": "Copyright Notice - Veo3.Directory",
+      "ogDescription": "Learn about our copyright policies and how we protect intellectual property rights.",
+      "twitterTitle": "Copyright Notice - Veo3.Directory",
+      "twitterDescription": "Learn about our copyright policies and how we protect intellectual property rights."
+    },
+    "title": "Copyright Notice",
+    "lastUpdated": "Last updated: {date}",
+    "sections": {
+      "protection": {
+        "title": "1. Copyright Protection",
+        "content": "All content included on this site, such as text, graphics, logos, button icons, images, audio clips, digital downloads, data compilations, and software, is the property of VEO3.Directory or its content suppliers and protected by international copyright laws."
+      },
+      "use": {
+        "title": "2. Use of Content",
+        "content": "The compilation of all content on this site is the exclusive property of VEO3.Directory and protected by international copyright laws. All software used on this site is the property of VEO3.Directory or its software suppliers and protected by international copyright laws."
+      },
+      "userContent": {
+        "title": "3. User Content",
+        "content": "By posting content on VEO3.Directory, you grant us the right to use, modify, publicly perform, publicly display, reproduce, and distribute such content on and through VEO3.Directory."
+      },
+      "infringement": {
+        "title": "4. Copyright Infringement",
+        "content": "If you believe that your work has been copied in a way that constitutes copyright infringement, please contact us at contact@veo3.directory with the following information:",
+        "items": [
+          "A description of the copyrighted work that you claim has been infringed",
+          "A description of where the material that you claim is infringing is located on the site",
+          "Your contact information",
+          "A statement that you have a good faith belief that the disputed use is not authorized by the copyright owner",
+          "A statement that the information in your notice is accurate and that you are the copyright owner or authorized to act on the copyright owner's behalf"
+        ]
+      },
+      "fairUse": {
+        "title": "5. Fair Use",
+        "content": "This site may contain copyrighted material the use of which has not always been specifically authorized by the copyright owner. We are making such material available in our efforts to advance understanding of environmental, political, human rights, economic, democracy, scientific, and social justice issues, etc."
+      },
+      "changes": {
+        "title": "6. Changes to Copyright Notice",
+        "content": "We may update our Copyright Notice from time to time. We will notify you of any changes by posting the new Copyright Notice on this page."
+      },
+      "contact": {
+        "title": "7. Contact Us",
+        "content": "If you have any questions about this Copyright Notice, please contact us at contact@veo3.directory."
+      }
+    }
   }
 }

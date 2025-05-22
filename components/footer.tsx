@@ -23,9 +23,9 @@ const footerLinks: FooterSection[] = [
   {
     title: 'legal',
     links: [
-      { key: 'terms', href: '#' },
-      { key: 'privacy', href: '#' },
-      { key: 'copyright', href: '#' },
+      { key: 'terms', href: '/terms' },
+      { key: 'privacy', href: '/privacy' },
+      { key: 'copyright', href: '/copyright' },
     ],
   },
   {
