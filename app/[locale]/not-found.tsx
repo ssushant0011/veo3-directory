@@ -4,8 +4,10 @@ import { Link } from '@/i18n/navigation';
 import { motion } from '@/lib/motion';
 import { Button } from '@/components/ui/button';
 import { Home, Video } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 export default function NotFound() {
+  const t = useTranslations('notFound');
   return (
     <div className="h-dynamic-screen flex items-center justify-center bg-muted/20">
       <div className="container max-w-lg text-center">
@@ -24,17 +26,17 @@ export default function NotFound() {
             </div>
           </div>
           
-          <h1 className="font-noto-serif text-4xl font-bold">页面未找到</h1>
+          <h1 className="font-noto-serif text-4xl font-bold">{t('title')}</h1>
           
           <p className="text-muted-foreground text-lg">
-            您请求的页面不存在或已被移除。
+            {t('description')}
           </p>
           
           <div className="pt-4">
             <Link href="/">
               <Button className="gap-2">
                 <Home className="h-4 w-4" />
-                返回首页
+                {t('backToHome')}
               </Button>
             </Link>
           </div>

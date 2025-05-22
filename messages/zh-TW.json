@@ -93,5 +93,10 @@
     "likes": "喜歡",
     "views": "次觀看",
     "swipeToSwitch": "上下滑動切換視頻"
+  },
+  "notFound": {
+    "title": "頁面未找到",
+    "description": "您請求的頁面不存在或已被移除。",
+    "backToHome": "返回首頁"
   }
 }

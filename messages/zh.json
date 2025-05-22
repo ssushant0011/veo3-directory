@@ -93,5 +93,10 @@
     "likes": "喜欢",
     "views": "次观看",
     "swipeToSwitch": "上下滑动切换视频"
+  },
+  "notFound": {
+    "title": "页面未找到",
+    "description": "您请求的页面不存在或已被移除。",
+    "backToHome": "返回首页"
   }
 }
