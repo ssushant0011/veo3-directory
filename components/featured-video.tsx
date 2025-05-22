@@ -3,17 +3,29 @@
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { motion } from '@/lib/motion';
-import { formatViewCount, formatDuration } from '@/lib/utils';
+import { formatViewCount, formatDuration, generateThumbnail } from '@/lib/utils';
 import { Play, Calendar, ThumbsUp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import type { Video } from '@/types/video';
+import { useEffect, useState } from 'react';
 
 type FeaturedVideoProps = {
   video: Video;
 };
 
 export default function FeaturedVideo({ video }: FeaturedVideoProps) {
+  const [thumbnailUrl, setThumbnailUrl] = useState<string>('');
+  
+  useEffect(() => {
+    const generateThumb = async () => {
+      const url = await generateThumbnail(video.title, video.author.name, video.videoUrl);
+      setThumbnailUrl(url);
+    };
+    
+    generateThumb();
+  }, [video.title, video.author.name, video.videoUrl]);
+
   const createdDate = new Date(video.createdAt).toLocaleDateString('zh-CN', {
     year: 'numeric',
     month: 'long',
@@ -36,10 +48,6 @@ export default function FeaturedVideo({ video }: FeaturedVideoProps) {
                 {video.title}
               </h1>
             </div>
-            
-            <p className="text-muted-foreground line-clamp-3 lg:line-clamp-4">
-              {video.description}
-            </p>
             
             <div className="flex items-center space-x-4">
               <Avatar className="h-12 w-12 border">
@@ -85,13 +93,15 @@ export default function FeaturedVideo({ video }: FeaturedVideoProps) {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="relative aspect-video rounded-xl overflow-hidden group"
           >
-            <Image
-              src={video.thumbnailUrl}
-              alt={video.title}
-              fill
-              priority
-              className="object-cover transition-all duration-500 group-hover:scale-105"
-            />
+            {thumbnailUrl && (
+              <Image
+                src={thumbnailUrl}
+                alt={video.title}
+                fill
+                priority
+                className="object-cover transition-all duration-500 group-hover:scale-105"
+              />
+            )}
             
             <Link href={`/video/${video.id}`}>
               <div className="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">

@@ -7,8 +7,6 @@ export interface VideoAuthor {
 export interface Video {
   id: string;
   title: string;
-  description: string;
-  thumbnailUrl: string;
   videoUrl: string;
   duration: number; // in seconds
   views: number;

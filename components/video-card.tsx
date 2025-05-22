@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { motion } from '@/lib/motion';
-import { formatViewCount, formatDuration } from '@/lib/utils';
+import { formatViewCount, formatDuration, generateThumbnail } from '@/lib/utils';
 import { Video, Play } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { cn } from '@/lib/utils';
@@ -22,7 +22,17 @@ export default function VideoCard({
   size = 'default' 
 }: VideoCardProps) {
   const [isHovered, setIsHovered] = useState(false);
+  const [thumbnailUrl, setThumbnailUrl] = useState<string>('');
   
+  useEffect(() => {
+    const generateThumb = async () => {
+      const url = await generateThumbnail(video.title, video.author.name, video.videoUrl);
+      setThumbnailUrl(url);
+    };
+    
+    generateThumb();
+  }, [video.title, video.author.name, video.videoUrl]);
+
   return (
     <motion.div
       initial="rest"
@@ -37,13 +47,15 @@ export default function VideoCard({
     >
       <Link href={`/video/${video.id}`}>
         <div className="relative aspect-video overflow-hidden rounded-t-xl">
-          <Image
-            src={video.thumbnailUrl}
-            alt={video.title}
-            fill
-            priority={priority}
-            className="object-cover transition-all duration-500 group-hover:scale-105"
-          />
+          {thumbnailUrl && (
+            <Image
+              src={thumbnailUrl}
+              alt={video.title}
+              fill
+              priority={priority}
+              className="object-cover transition-all duration-500 group-hover:scale-105"
+            />
+          )}
           
           <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-all duration-300" />
           
@@ -92,12 +104,6 @@ export default function VideoCard({
               </div>
             </div>
           </div>
-          
-          {size === 'large' && (
-            <p className="text-sm text-muted-foreground line-clamp-2">
-              {video.description}
-            </p>
-          )}
           
         </div>
       </Link>
