@@ -5,7 +5,6 @@ import { Link } from '@/i18n/navigation';
 import { useTheme } from 'next-themes';
 import { Button } from '@/components/ui/button';
 import { 
-  Video, 
   Moon, 
   Sun, 
   Menu, 
@@ -43,7 +42,7 @@ export default function Header() {
     }`}>
       <div className="container mx-auto px-4 max-w-7xl flex items-center justify-between">
         <Link href="/" className="flex items-center space-x-2">
-          <Video className="h-6 w-6 text-primary" />
+          <img src="/favicon.svg" alt="Logo" className="h-8 w-8" />
           <span className="font-noto-serif font-bold text-xl">{siteConfig.name}</span>
         </Link>
         
@@ -78,7 +77,7 @@ export default function Header() {
           <div className="container mx-auto px-4 max-w-7xl py-4">
             <div className="flex justify-between items-center">
               <Link href="/" className="flex items-center space-x-2">
-                <Video className="h-6 w-6 text-primary" />
+                <img src="/favicon.svg" alt="Logo" className="h-6 w-6" />
                 <span className="font-noto-serif font-bold text-xl">{siteConfig.name}</span>
               </Link>
               <Button

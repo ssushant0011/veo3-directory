@@ -1,6 +1,6 @@
 import { siteConfig } from '@/config/site';
 import { Link } from '@/i18n/navigation';
-import { Video, Github, Mail } from 'lucide-react';
+import { Github, Mail } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { localesMap } from '@/i18n/routing';
 
@@ -46,7 +46,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div>
             <Link href="/" className="flex items-center space-x-2">
-              <Video className="h-6 w-6 text-primary" />
+              <img src="/favicon.svg" alt="Logo" className="h-8 w-8" />
               <span className="font-noto-serif font-bold text-xl">{siteConfig.name}</span>
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">
