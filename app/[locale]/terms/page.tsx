@@ -122,3 +122,4 @@ export default async function TermsPage({ params: { locale } }: { params: { loca
     </div>
   )
 } 
+export const runtime = 'edge';

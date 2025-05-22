@@ -127,3 +127,4 @@ export default async function PrivacyPage({ params: { locale } }: { params: { lo
     </div>
   )
 } 
+export const runtime = 'edge';

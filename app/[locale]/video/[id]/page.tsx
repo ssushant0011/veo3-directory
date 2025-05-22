@@ -92,3 +92,4 @@ export default function VideoPage({ params }: VideoPageProps) {
     </div>
   );
 }
+export const runtime = 'edge';

@@ -122,3 +122,5 @@ export default async function CopyrightPage({ params: { locale } }: { params: { 
     </div>
   )
 } 
+
+export const runtime = 'edge';
