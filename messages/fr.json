@@ -1,5 +1,245 @@
 {
   "home": {
     "exploreMoreVideos": "Explorer Plus de Vidéos"
+  },
+  "Metadata": {
+    "veo3": {
+      "title": "Veo3.Directory",
+      "description": "Veo3.Directory est un répertoire de vidéos Veo3.",
+      "ogTitle": "Veo3.Directory",
+      "ogDescription": "Veo3.Directory est un répertoire de vidéos Veo3.",
+      "twitterTitle": "Veo3.Directory",
+      "twitterDescription": "Veo3.Directory est un répertoire de vidéos Veo3."
+    }
+  },
+  "stats": {
+    "totalVideos": "Total des Vidéos",
+    "newTodayVideos": "Nouveaux Aujourd'hui",
+    "lastUpdated": "Dernière Mise à Jour"
+  },
+  "featuredVideo": {
+    "creator": "Créateur",
+    "likes": "J'aime",
+    "views": "Vues",
+    "watchNow": "Regarder Maintenant"
+  },
+  "faq": {
+    "title": "FAQ Veo 3",
+    "description": "À propos de la plateforme d'agrégation de vidéos Veo 3, vous aidant à mieux comprendre et utiliser nos services.",
+    "items": [
+      {
+        "question": "Que sont les vidéos générées par Veo 3 ?",
+        "answer": "Veo 3 est le dernier modèle de génération de vidéo de Google, capable de créer du contenu vidéo de haute qualité et réaliste. Notre plateforme collecte et présente les vidéos les plus passionnantes générées par ce modèle, couvrant un large éventail de sujets, des paysages naturels à la technologie future."
+      },
+      {
+        "question": "Puis-je télécharger ces vidéos Veo 3 ?",
+        "answer": "Actuellement, notre plateforme est principalement utilisée pour afficher et profiter des vidéos générées par Veo 3. En raison des restrictions de droits d'auteur et d'utilisation, nous n'offrons pas de fonctionnalité de téléchargement de vidéos. Si vous avez des besoins spécifiques d'utilisation de vidéo, veuillez contacter notre équipe de service client."
+      },
+      {
+        "question": "Comment soumettre vos propres vidéos créées avec Veo 3 ?",
+        "answer": "Nous accueillons les créateurs pour soumettre des vidéos de haute qualité créées avec Veo 3. Veuillez nous contacter via les informations de contact en bas du site web, et inclure votre lien vidéo ou fichier, ainsi qu'une brève description. Notre équipe examinera le contenu soumis et l'ajoutera à notre plateforme s'il répond aux critères."
+      },
+      {
+        "question": "À quelle fréquence le contenu est-il mis à jour sur la plateforme ?",
+        "answer": "Nous mettons à jour le contenu de la plateforme quotidiennement, en ajoutant de nouvelles vidéos générées par Veo 3. Vous pouvez vérifier la dernière heure de mise à jour et le nombre de nouvelles vidéos dans les statistiques sur la page d'accueil. Nous nous engageons à fournir aux utilisateurs le contenu vidéo généré par IA le plus récent et de la plus haute qualité."
+      },
+      {
+        "question": "Comment utiliser le modèle Veo 3 pour créer vos propres vidéos ?",
+        "answer": "Actuellement, le modèle Veo 3 est encore en phase de développement et de test interne, et n'a pas été rendu public. Notre plateforme présente principalement du contenu généré officiellement ou autorisé par Veo 3. À mesure que la technologie progresse, nous mettrons à jour les informations pertinentes en temps opportun, et lorsque Veo 3 sera disponible publiquement, nous fournirons également des tutoriels et guides pertinents."
+      },
+      {
+        "question": "Quelles sont les limites de durée pour les vidéos Veo 3 ?",
+        "answer": "Actuellement, Veo 3 peut générer des vidéos d'une durée allant jusqu'à 8 secondes. Ces courts clips vidéo sont parfaits pour le contenu d'aperçu et peuvent également être assemblés pour former des histoires plus longues. Cette conception permet aux créateurs de combiner de manière flexible plusieurs clips pour créer un contenu vidéo plus riche."
+      },
+      {
+        "question": "Comment identifier les vidéos générées par Veo 3 ?",
+        "answer": "Chaque vidéo générée par Veo 3 contient un filigrane SynthID invisible, qui est utilisé pour identifier qu'il s'agit de contenu créé par IA. Ce mécanisme d'identification aide à maintenir la transparence et les normes éthiques pour l'utilisation de contenu IA, permettant aux spectateurs de comprendre clairement la source de la vidéo."
+      },
+      {
+        "question": "Qu'est-ce qui rend Veo 3 spécial pour les créateurs ?",
+        "answer": "Veo 3 n'est pas seulement un outil d'IA cool, il révolutionne vraiment les règles de la création vidéo. Il permet aux créateurs ordinaires d'obtenir des capacités qui n'étaient auparavant disponibles que pour ceux ayant un équipement coûteux et des studios professionnels. En décrivant simplement leurs idées, les créateurs peuvent les transformer en beau contenu vidéo, réduisant considérablement les barrières à la création vidéo."
+      }
+    ]
+  },
+  "header": {
+    "toggleTheme": "Changer de Thème",
+    "language": "Langue",
+    "theme": "Thème",
+    "light": "Clair",
+    "dark": "Sombre"
+  },
+  "footer": {
+    "description": "Explorez un contenu vidéo incroyable généré par le modèle Veo 3 de Google, découvrez la nouveauté et la créativité à tout moment.",
+    "legal": {
+      "title": "Légal",
+      "terms": "Conditions d'Utilisation",
+      "privacy": "Politique de Confidentialité",
+      "copyright": "Avis de Droits d'Auteur"
+    },
+    "languages": {
+      "title": "Langues"
+    },
+    "copyright": "© {year} Plateforme d'Agrégation de Vidéos Veo 3. Tous droits réservés."
+  },
+  "videoPlayer": {
+    "loading": "Chargement...",
+    "previousVideo": "Vidéo Précédente",
+    "nextVideo": "Vidéo Suivante",
+    "creator": "Créateur",
+    "likes": "J'aime",
+    "views": "Vues",
+    "swipeToSwitch": "Glissez pour changer de vidéo"
+  },
+  "notFound": {
+    "title": "Page Non Trouvée",
+    "description": "La page que vous avez demandée n'existe pas ou a été supprimée.",
+    "backToHome": "Retour à l'Accueil"
+  },
+  "copyright": {
+    "metadata": {
+      "title": "Avis de Droits d'Auteur - Veo3.Directory",
+      "description": "Apprenez-en plus sur nos politiques de droits d'auteur et comment nous protégeons les droits de propriété intellectuelle.",
+      "ogTitle": "Avis de Droits d'Auteur - Veo3.Directory",
+      "ogDescription": "Apprenez-en plus sur nos politiques de droits d'auteur et comment nous protégeons les droits de propriété intellectuelle.",
+      "twitterTitle": "Avis de Droits d'Auteur - Veo3.Directory",
+      "twitterDescription": "Apprenez-en plus sur nos politiques de droits d'auteur et comment nous protégeons les droits de propriété intellectuelle."
+    },
+    "title": "Avis de Droits d'Auteur",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "sections": {
+      "protection": {
+        "title": "1. Protection des Droits d'Auteur",
+        "content": "Tout le contenu inclus sur ce site, tel que le texte, les graphiques, les logos, les icônes de boutons, les images, les clips audio, les téléchargements numériques, les compilations de données et les logiciels, est la propriété de VEO3.Directory ou de ses fournisseurs de contenu et est protégé par les lois internationales sur les droits d'auteur."
+      },
+      "use": {
+        "title": "2. Utilisation du Contenu",
+        "content": "La compilation de tout le contenu sur ce site est la propriété exclusive de VEO3.Directory et est protégée par les lois internationales sur les droits d'auteur. Tout le logiciel utilisé sur ce site est la propriété de VEO3.Directory ou de ses fournisseurs de logiciels et est protégé par les lois internationales sur les droits d'auteur."
+      },
+      "userContent": {
+        "title": "3. Contenu Utilisateur",
+        "content": "En publiant du contenu sur VEO3.Directory, vous nous accordez le droit d'utiliser, de modifier, de présenter publiquement, d'afficher publiquement, de reproduire et de distribuer ce contenu sur et à travers VEO3.Directory."
+      },
+      "infringement": {
+        "title": "4. Violation des Droits d'Auteur",
+        "content": "Si vous pensez que votre travail a été copié d'une manière qui constitue une violation des droits d'auteur, veuillez nous contacter à contact@veo3.directory avec les informations suivantes :",
+        "items": [
+          "Une description de l'œuvre protégée par les droits d'auteur que vous prétendez avoir été violée",
+          "Une description de l'endroit où se trouve le matériel que vous prétendez violer sur le site",
+          "Vos informations de contact",
+          "Une déclaration indiquant que vous croyez de bonne foi que l'utilisation contestée n'est pas autorisée par le propriétaire des droits d'auteur",
+          "Une déclaration indiquant que les informations dans votre avis sont exactes et que vous êtes le propriétaire des droits d'auteur ou autorisé à agir au nom du propriétaire des droits d'auteur"
+        ]
+      },
+      "fairUse": {
+        "title": "5. Utilisation Équitable",
+        "content": "Ce site peut contenir du matériel protégé par les droits d'auteur dont l'utilisation n'a pas toujours été spécifiquement autorisée par le propriétaire des droits d'auteur. Nous mettons ce matériel à disposition dans nos efforts pour faire progresser la compréhension des questions environnementales, politiques, des droits de l'homme, économiques, démocratiques, scientifiques et de justice sociale, etc."
+      },
+      "changes": {
+        "title": "6. Modifications de l'Avis de Droits d'Auteur",
+        "content": "Nous pouvons mettre à jour notre Avis de Droits d'Auteur de temps à autre. Nous vous informerons de tout changement en publiant le nouvel Avis de Droits d'Auteur sur cette page."
+      },
+      "contact": {
+        "title": "7. Contactez-nous",
+        "content": "Si vous avez des questions concernant cet Avis de Droits d'Auteur, veuillez nous contacter à contact@veo3.directory."
+      }
+    }
+  },
+  "privacy": {
+    "metadata": {
+      "title": "Politique de Confidentialité - Veo3.Directory",
+      "description": "Apprenez comment nous collectons, utilisons et protégeons vos informations personnelles.",
+      "ogTitle": "Politique de Confidentialité - Veo3.Directory",
+      "ogDescription": "Apprenez comment nous collectons, utilisons et protégeons vos informations personnelles.",
+      "twitterTitle": "Politique de Confidentialité - Veo3.Directory",
+      "twitterDescription": "Apprenez comment nous collectons, utilisons et protégeons vos informations personnelles."
+    },
+    "title": "Politique de Confidentialité",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "sections": {
+      "information": {
+        "title": "1. Informations que Nous Collectons",
+        "content": "Nous collectons les informations que vous nous fournissez directement, y compris, mais sans s'y limiter, votre nom, votre adresse e-mail et toute autre information que vous choisissez de fournir."
+      },
+      "usage": {
+        "title": "2. Comment Nous Utilisons Vos Informations",
+        "content": "Nous utilisons les informations que nous collectons pour :",
+        "items": [
+          "Fournir, maintenir et améliorer nos services",
+          "Traiter et compléter les transactions",
+          "Vous envoyer des avis techniques et des messages de support",
+          "Communiquer avec vous concernant les produits, services et événements"
+        ]
+      },
+      "sharing": {
+        "title": "3. Partage d'Informations",
+        "content": "Nous ne partageons pas vos informations personnelles avec des tiers, sauf comme décrit dans cette politique de confidentialité."
+      },
+      "security": {
+        "title": "4. Sécurité des Données",
+        "content": "Nous prenons des mesures raisonnables pour aider à protéger vos informations personnelles contre la perte, le vol, l'utilisation abusive, l'accès non autorisé, la divulgation, l'altération et la destruction."
+      },
+      "cookies": {
+        "title": "5. Cookies",
+        "content": "Nous utilisons des cookies et des technologies de suivi similaires pour suivre l'activité sur notre site web et conserver certaines informations. Vous pouvez demander à votre navigateur de refuser tous les cookies ou d'indiquer quand un cookie est envoyé."
+      },
+      "rights": {
+        "title": "6. Vos Droits",
+        "content": "Vous avez le droit d'accéder, de mettre à jour ou de supprimer vos informations personnelles. Vous pouvez également vous opposer à notre traitement de vos informations personnelles."
+      },
+      "changes": {
+        "title": "7. Modifications de cette Politique",
+        "content": "Nous pouvons mettre à jour notre Politique de Confidentialité de temps à autre. Nous vous informerons de tout changement en publiant la nouvelle Politique de Confidentialité sur cette page."
+      },
+      "contact": {
+        "title": "8. Contactez-nous",
+        "content": "Si vous avez des questions concernant cette Politique de Confidentialité, veuillez nous contacter à contact@veo3.directory."
+      }
+    }
+  },
+  "terms": {
+    "metadata": {
+      "title": "Conditions d'Utilisation - Veo3.Directory",
+      "description": "Apprenez-en plus sur nos conditions d'utilisation et les règles pour utiliser notre plateforme.",
+      "ogTitle": "Conditions d'Utilisation - Veo3.Directory",
+      "ogDescription": "Apprenez-en plus sur nos conditions d'utilisation et les règles pour utiliser notre plateforme.",
+      "twitterTitle": "Conditions d'Utilisation - Veo3.Directory",
+      "twitterDescription": "Apprenez-en plus sur nos conditions d'utilisation et les règles pour utiliser notre plateforme."
+    },
+    "title": "Conditions d'Utilisation",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "sections": {
+      "acceptance": {
+        "title": "1. Acceptation des Conditions",
+        "content": "En accédant et en utilisant VEO3.Directory, vous acceptez et acceptez d'être lié par les termes et dispositions de cet accord."
+      },
+      "license": {
+        "title": "2. Licence d'Utilisation",
+        "content": "L'autorisation est accordée d'accéder temporairement aux matériaux (informations ou logiciels) sur VEO3.Directory uniquement pour une visualisation personnelle, non commerciale et transitoire."
+      },
+      "disclaimer": {
+        "title": "3. Clause de Non-responsabilité",
+        "content": "Les matériaux sur VEO3.Directory sont fournis 'tels quels'. VEO3.Directory ne fait aucune garantie, expresse ou implicite, et décline par la présente toutes les autres garanties, y compris, sans limitation, les garanties implicites ou conditions de qualité marchande, d'adéquation à un usage particulier, ou de non-violation de propriété intellectuelle ou autre violation de droits."
+      },
+      "limitations": {
+        "title": "4. Limitations",
+        "content": "En aucun cas VEO3.Directory ou ses fournisseurs ne seront responsables des dommages (y compris, sans limitation, les dommages pour perte de données ou de profit, ou en raison d'une interruption d'activité) découlant de l'utilisation ou de l'impossibilité d'utiliser les matériaux sur VEO3.Directory."
+      },
+      "revisions": {
+        "title": "5. Révisions et Erreurs",
+        "content": "Les matériaux apparaissant sur VEO3.Directory peuvent inclure des erreurs techniques, typographiques ou photographiques. VEO3.Directory ne garantit pas que l'un des matériaux sur son site web est exact, complet ou actuel."
+      },
+      "links": {
+        "title": "6. Liens",
+        "content": "VEO3.Directory n'a pas examiné tous les sites liés à son site web et n'est pas responsable du contenu de ces sites liés. L'inclusion d'un lien n'implique pas l'approbation du site par VEO3.Directory."
+      },
+      "modifications": {
+        "title": "7. Modifications",
+        "content": "VEO3.Directory peut réviser ces conditions d'utilisation pour son site web à tout moment sans préavis. En utilisant ce site web, vous acceptez d'être lié par la version actuelle de ces conditions d'utilisation."
+      },
+      "contact": {
+        "title": "8. Informations de Contact",
+        "content": "Si vous avez des questions concernant ces Conditions d'Utilisation, veuillez nous contacter à contact@veo3.directory."
+      }
+    }
   }
 }
