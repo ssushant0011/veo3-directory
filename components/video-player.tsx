@@ -27,6 +27,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
   const [swipeDirection, setSwipeDirection] = useState<'up' | 'down' | null>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [thumbnailUrl, setThumbnailUrl] = useState<string>('');
+  const videoRef = useRef<HTMLVideoElement>(null);
   
   // Set up related videos and current video index
   useEffect(() => {
@@ -36,6 +37,17 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
       setCurrentIndex(0);
     }
   }, [video, videoId]);
+  
+  // Cleanup video on unmount
+  useEffect(() => {
+    return () => {
+      if (videoRef.current) {
+        videoRef.current.pause();
+        videoRef.current.src = '';
+        videoRef.current.load();
+      }
+    };
+  }, []);
   
   // Generate thumbnail for current video
   useEffect(() => {
@@ -149,6 +161,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
         >
           <div className="relative flex-1 flex items-center justify-center bg-black">
             <video
+              ref={videoRef}
               src={currentVideo.videoUrl}
               poster={thumbnailUrl}
               controls

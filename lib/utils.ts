@@ -86,6 +86,12 @@ export async function generateThumbnail(title: string, authorName: string, video
         ctx.font = '32px system-ui';
         ctx.fillText(`by ${authorName}`, canvas.width / 2, y + 40);
         
+        // 清理视频元素
+        video.pause();
+        video.src = '';
+        video.load();
+        video.remove();
+        
         return canvas.toDataURL('image/jpeg', 0.8);
       }
     } catch (error) {
