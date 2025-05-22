@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: VideoPageProps): Promise<Meta
   
   return {
     title: `${video.title} - Veo3`,
-    description: video.description
+    description: video.title
   };
 }
 

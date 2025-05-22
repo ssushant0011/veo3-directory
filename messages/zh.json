@@ -11,5 +11,10 @@
       "twitterTitle": "Veo3.Directory",
       "twitterDescription": "Veo3.Directory 是一个 Veo3 视频的目录。"
     }
+  },
+  "stats": {
+    "totalVideos": "视频总数",
+    "newTodayVideos": "今日新增",
+    "lastUpdated": "最近收录"
   }
 }

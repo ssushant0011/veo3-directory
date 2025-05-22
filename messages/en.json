@@ -11,5 +11,10 @@
       "twitterTitle": "Veo3.Directory",
       "twitterDescription": "Veo3.Directory is a directory of Veo3 videos."
     }
+  },
+  "stats": {
+    "totalVideos": "Total Videos",
+    "newTodayVideos": "New Today",
+    "lastUpdated": "Last Updated"
   }
 }

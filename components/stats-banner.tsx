@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { motion } from '@/lib/motion';
 import { formatRelativeTime } from '@/lib/utils';
 import { Disc, FilePlus } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 type StatsBannerProps = {
   totalVideos: number;
@@ -16,6 +17,7 @@ export default function StatsBanner({
   newTodayVideos, 
   lastUpdated 
 }: StatsBannerProps) {
+  const t = useTranslations('stats');
   const [count, setCount] = useState(0);
   const [newCount, setNewCount] = useState(0);
   
@@ -58,7 +60,7 @@ export default function StatsBanner({
           <div className="flex flex-col items-center md:items-start md:border-r border-border/50 px-4">
             <div className="flex items-center space-x-2 text-primary">
               <Disc className="h-5 w-5" />
-              <h3 className="font-noto-serif font-medium">视频总数</h3>
+              <h3 className="font-noto-serif font-medium">{t('totalVideos')}</h3>
             </div>
             <p className="mt-1 text-3xl font-bold">{count.toLocaleString()}</p>
           </div>
@@ -66,13 +68,13 @@ export default function StatsBanner({
           <div className="flex flex-col items-center md:border-r border-border/50 px-4">
             <div className="flex items-center space-x-2 text-emerald-500">
               <FilePlus className="h-5 w-5" />
-              <h3 className="font-noto-serif font-medium">今日新增</h3>
+              <h3 className="font-noto-serif font-medium">{t('newTodayVideos')}</h3>
             </div>
             <p className="mt-1 text-3xl font-bold">{newCount.toLocaleString()}</p>
           </div>
           
           <div className="flex flex-col items-center md:items-end px-4">
-            <h3 className="font-noto-serif font-medium text-muted-foreground">最近收录</h3>
+            <h3 className="font-noto-serif font-medium text-muted-foreground">{t('lastUpdated')}</h3>
             <p className="mt-1 text-lg font-medium">{formatRelativeTime(lastUpdated)}</p>
           </div>
         </motion.div>

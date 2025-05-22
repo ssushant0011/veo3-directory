@@ -1,5 +1,20 @@
 {
   "home": {
     "exploreMoreVideos": "探索更多視頻"
+  },
+  "Metadata": {
+    "veo3": {
+      "title": "Veo3.Directory",
+      "description": "Veo3.Directory 是一個 Veo3 視頻的目錄。",
+      "ogTitle": "Veo3.Directory",
+      "ogDescription": "Veo3.Directory 是一個 Veo3 視頻的目錄。",
+      "twitterTitle": "Veo3.Directory",
+      "twitterDescription": "Veo3.Directory 是一個 Veo3 視頻的目錄。"
+    }
+  },
+  "stats": {
+    "totalVideos": "視頻總數",
+    "newTodayVideos": "今日新增",
+    "lastUpdated": "最近更新"
   }
 }

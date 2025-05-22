@@ -118,8 +118,8 @@ export const videos: Video[] = [
 
 // Mock statistics
 export const videoStats: VideoStats = {
-  totalVideos: 1258,
-  newTodayVideos: 42,
+  totalVideos: 20,
+  newTodayVideos: 20,
   lastUpdated: new Date().toISOString() // This will be "just now"
 };
 
