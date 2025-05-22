@@ -120,7 +120,7 @@ export const videos: Video[] = [
 export const videoStats: VideoStats = {
   totalVideos: 20,
   newTodayVideos: 20,
-  lastUpdated: new Date().toISOString() // This will be "just now"
+  lastUpdated: '10 minutes ago' // This will be "just now"
 };
 
 // Get a single video by ID

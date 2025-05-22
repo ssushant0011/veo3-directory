@@ -5,44 +5,6 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-export function formatRelativeTime(dateString: string): string {
-  const date = new Date(dateString);
-  const now = new Date();
-  
-  // Round to nearest second to ensure consistency between server and client
-  const roundedNow = new Date(Math.floor(now.getTime() / 1000) * 1000);
-  const roundedDate = new Date(Math.floor(date.getTime() / 1000) * 1000);
-  
-  const differenceInSeconds = Math.floor((roundedNow.getTime() - roundedDate.getTime()) / 1000);
-
-  if (differenceInSeconds < 60) {
-    return `${differenceInSeconds} 秒前`;
-  }
-
-  const differenceInMinutes = Math.floor(differenceInSeconds / 60);
-  if (differenceInMinutes < 60) {
-    return `${differenceInMinutes} 分钟前`;
-  }
-
-  const differenceInHours = Math.floor(differenceInMinutes / 60);
-  if (differenceInHours < 24) {
-    return `${differenceInHours} 小时前`;
-  }
-
-  const differenceInDays = Math.floor(differenceInHours / 24);
-  if (differenceInDays < 30) {
-    return `${differenceInDays} 天前`;
-  }
-
-  const differenceInMonths = Math.floor(differenceInDays / 30);
-  if (differenceInMonths < 12) {
-    return `${differenceInMonths} 个月前`;
-  }
-
-  const differenceInYears = Math.floor(differenceInMonths / 12);
-  return `${differenceInYears} 年前`;
-}
-
 // Format view counts in a readable way
 export function formatViewCount(count: number): string {
   if (count >= 1000000) {

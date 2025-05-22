@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from 'react';
 import { motion } from '@/lib/motion';
-import { formatRelativeTime } from '@/lib/utils';
 import { Disc, FilePlus } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 
@@ -75,7 +74,7 @@ export default function StatsBanner({
           
           <div className="flex flex-col items-center md:items-end px-4">
             <h3 className="font-noto-serif font-medium text-muted-foreground">{t('lastUpdated')}</h3>
-            <p className="mt-1 text-lg font-medium">{formatRelativeTime(lastUpdated)}</p>
+            <p className="mt-1 text-lg font-medium">{lastUpdated}</p>
           </div>
         </motion.div>
       </div>
