@@ -1,5 +1,15 @@
 {
   "home": {
     "exploreMoreVideos": "Explore More Videos"
+  },
+  "Metadata": {
+    "veo3": {
+      "title": "Veo3.Directory",
+      "description": "Veo3.Directory is a directory of Veo3 videos.",
+      "ogTitle": "Veo3.Directory",
+      "ogDescription": "Veo3.Directory is a directory of Veo3 videos.",
+      "twitterTitle": "Veo3.Directory",
+      "twitterDescription": "Veo3.Directory is a directory of Veo3 videos."
+    }
   }
 }

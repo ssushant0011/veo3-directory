@@ -7,7 +7,6 @@ import { formatViewCount } from '@/lib/utils';
 import { ChevronUp, ChevronDown, Calendar, ThumbsUp, User } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { getVideoById, getRelatedVideos } from '@/lib/data';
 import type { Video } from '@/types/video';
 
@@ -150,14 +149,6 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
                   <h1 className="font-noto-serif text-2xl font-bold text-balance">
                     {currentVideo.title}
                   </h1>
-                  
-                  <div className="flex flex-wrap gap-2">
-                    {currentVideo.tags.map(tag => (
-                      <Badge key={tag.id} variant="secondary" className="text-xs">
-                        {tag.name}
-                      </Badge>
-                    ))}
-                  </div>
                 </div>
                 
                 <div className="flex items-center gap-2">

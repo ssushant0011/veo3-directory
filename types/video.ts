@@ -1,8 +1,3 @@
-export interface VideoTag {
-  id: string;
-  name: string;
-}
-
 export interface VideoAuthor {
   id: string;
   name: string;
@@ -20,7 +15,6 @@ export interface Video {
   likes: number;
   createdAt: string;
   author: VideoAuthor;
-  tags: VideoTag[];
 }
 
 export interface VideoStats {

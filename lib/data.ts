@@ -16,12 +16,7 @@ export const videos: Video[] = [
       id: 'a1',
       name: 'AI 影像实验室',
       avatarUrl: 'https://images.pexels.com/photos/7148384/pexels-photo-7148384.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
-    },
-    tags: [
-      { id: 't1', name: '自然' },
-      { id: 't2', name: '日出' },
-      { id: 't3', name: '山脉' }
-    ]
+    }
   },
   {
     id: '2',
@@ -38,11 +33,6 @@ export const videos: Video[] = [
       name: '未来科技影像',
       avatarUrl: 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
     },
-    tags: [
-      { id: 't4', name: '未来' },
-      { id: 't5', name: '科技' },
-      { id: 't6', name: '城市' }
-    ]
   },
   {
     id: '3',
@@ -59,11 +49,6 @@ export const videos: Video[] = [
       name: '深海影像',
       avatarUrl: 'https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
     },
-    tags: [
-      { id: 't7', name: '海洋' },
-      { id: 't8', name: '生物' },
-      { id: 't9', name: '探索' }
-    ]
   },
   {
     id: '4',
@@ -80,11 +65,6 @@ export const videos: Video[] = [
       name: '自然时光',
       avatarUrl: 'https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
     },
-    tags: [
-      { id: 't10', name: '森林' },
-      { id: 't11', name: '四季' },
-      { id: 't12', name: '自然' }
-    ]
   },
   {
     id: '5',
@@ -101,11 +81,6 @@ export const videos: Video[] = [
       name: '数字艺术工作室',
       avatarUrl: 'https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
     },
-    tags: [
-      { id: 't13', name: '艺术' },
-      { id: 't14', name: '抽象' },
-      { id: 't15', name: '创意' }
-    ]
   },
   {
     id: '6',
@@ -122,11 +97,6 @@ export const videos: Video[] = [
       name: '太空影像',
       avatarUrl: 'https://images.pexels.com/photos/1499327/pexels-photo-1499327.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
     },
-    tags: [
-      { id: 't16', name: '太空' },
-      { id: 't17', name: '探索' },
-      { id: 't18', name: '科幻' }
-    ]
   },
   {
     id: '7',
@@ -143,11 +113,6 @@ export const videos: Video[] = [
       name: '历史重现',
       avatarUrl: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
     },
-    tags: [
-      { id: 't19', name: '历史' },
-      { id: 't20', name: '文明' },
-      { id: 't21', name: '建筑' }
-    ]
   },
   {
     id: '8',
@@ -163,12 +128,7 @@ export const videos: Video[] = [
       id: 'a8',
       name: '科学视觉工作室',
       avatarUrl: 'https://images.pexels.com/photos/834863/pexels-photo-834863.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
-    },
-    tags: [
-      { id: 't22', name: '科学' },
-      { id: 't23', name: '微观' },
-      { id: 't24', name: '生物学' }
-    ]
+    }
   },
 ];
 

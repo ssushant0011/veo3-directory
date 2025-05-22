@@ -7,7 +7,6 @@ import { motion } from '@/lib/motion';
 import { formatViewCount, formatDuration } from '@/lib/utils';
 import { Video, Play } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import type { Video as VideoType } from '@/types/video';
 
@@ -100,13 +99,6 @@ export default function VideoCard({
             </p>
           )}
           
-          <div className="flex flex-wrap gap-2">
-            {video.tags.slice(0, size === 'large' ? 3 : 2).map(tag => (
-              <Badge key={tag.id} variant="secondary" className="text-xs">
-                {tag.name}
-              </Badge>
-            ))}
-          </div>
         </div>
       </Link>
     </motion.div>

@@ -1,5 +1,15 @@
 {
   "home": {
     "exploreMoreVideos": "探索更多视频"
+  },
+  "Metadata": {
+    "veo3": {
+      "title": "Veo3.Directory",
+      "description": "Veo3.Directory 是一个 Veo3 视频的目录。",
+      "ogTitle": "Veo3.Directory",
+      "ogDescription": "Veo3.Directory 是一个 Veo3 视频的目录。", 
+      "twitterTitle": "Veo3.Directory",
+      "twitterDescription": "Veo3.Directory 是一个 Veo3 视频的目录。"
+    }
   }
 }

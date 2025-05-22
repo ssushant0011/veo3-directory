@@ -6,7 +6,6 @@ import { motion } from '@/lib/motion';
 import { formatViewCount, formatDuration } from '@/lib/utils';
 import { Play, Calendar, ThumbsUp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import type { Video } from '@/types/video';
 
@@ -32,13 +31,6 @@ export default function FeaturedVideo({ video }: FeaturedVideoProps) {
             className="flex flex-col space-y-6"
           >
             <div className="space-y-2">
-              <div className="flex space-x-2">
-                {video.tags.map(tag => (
-                  <Badge key={tag.id} className="text-xs">
-                    {tag.name}
-                  </Badge>
-                ))}
-              </div>
               
               <h1 className="font-noto-serif text-3xl lg:text-4xl font-bold tracking-tight text-balance">
                 {video.title}
