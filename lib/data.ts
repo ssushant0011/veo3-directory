@@ -4,7 +4,7 @@ import { Video, VideoStats } from '@/types/video';
 export const videos: Video[] = [
   {
     id: '1',
-    title: '梦幻般的山脉日出场景',
+    title: 'Counter-Strike combat',
     videoUrl: 'https://video.twimg.com/amplify_video/1925113495659728896/vid/avc1/1920x1080/M-k2g0-rTnUCoVfh.mp4',
     duration: 62,
     views: 14540000,
@@ -18,16 +18,16 @@ export const videos: Video[] = [
   },
   {
     id: '2',
-    title: '未来城市交通系统概念',
-    videoUrl: 'https://player.vimeo.com/external/308162286.hd.mp4?s=fea539ddbc6a63a75e673ad9464555fe64202b7f&profile_id=175&oauth2_token_id=57447761',
-    duration: 93,
-    views: 890450,
-    likes: 21900,
-    createdAt: '2023-11-20T14:35:00Z',
+    title: 'You gotta check out this giraffe\'s flow! ',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924918878695501824/vid/avc1/1280x720/S9k5ivTNA7oHnRI8.mp4?tag=14',
+    duration: 8,
+    views: 41000,
+    likes: 406,
+    createdAt: '2025-05-21T04:35:00Z',
     author: {
       id: 'a2',
-      name: '未来科技影像',
-      avatarUrl: 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
+      name: 'Emanuele Bugliarello',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1158598580900208641/LvXYHTn-_bigger.jpg'
     },
   },
   {
