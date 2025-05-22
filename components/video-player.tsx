@@ -46,7 +46,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
         videoRef.current.load();
       }
     };
-  }, []);
+  }, [videoId]);
   
   // Handle URL changes when navigating videos
   useEffect(() => {
@@ -151,7 +151,6 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
               src={currentVideo.videoUrl}
               poster={`/thumbnails/${currentVideo.id}.png`}
               controls
-              autoPlay
               playsInline
               className="max-h-full max-w-full"
             />

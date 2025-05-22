@@ -13,7 +13,6 @@ type VideoPageProps = {
 };
 
 export async function generateMetadata({ params: { locale, id } }: VideoPageProps): Promise<Metadata> {
-  const t = await getTranslations({ locale, namespace: 'Metadata-svg-category' });
   const video = getVideoById(id);
 
   const title = video?.title || '';
