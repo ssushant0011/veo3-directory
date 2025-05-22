@@ -14,21 +14,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { cn } from '@/lib/utils';
-
-const localesMap = {
-  "en": "English",
-  "zh": "中文",
-  "zh-TW": "繁體中文",
-  "ja": "日本語",
-  "ru": "русский",
-  "pt": "português",
-  "es": "español",
-  "ko": "한국어",
-  "ar": "العربية",
-  "hi": "हिंदी",
-  "fr": "français",
-  "de": "deutsch",
-}
+import { localesMap } from '@/i18n/routing';
 
 export default function LocaleSwitcher() {
   const t = useTranslations('navigation');

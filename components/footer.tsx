@@ -1,35 +1,45 @@
 import { siteConfig } from '@/config/site';
 import { Link } from '@/i18n/navigation';
 import { Video, Github, Mail } from 'lucide-react';
+import { useTranslations } from 'next-intl';
+import { localesMap } from '@/i18n/routing';
 
-const footerLinks = [
+type LegalLink = {
+  key: string;
+  href: string;
+};
+
+type LanguageLink = {
+  label: string;
+  href: string;
+};
+
+type FooterSection = {
+  title: string;
+  links: LegalLink[] | LanguageLink[];
+};
+
+const footerLinks: FooterSection[] = [
   {
-    title: '关于我们',
+    title: 'legal',
     links: [
-      { label: '公司简介', href: '#' },
-      { label: '技术团队', href: '#' },
-      { label: '联系我们', href: '#' },
+      { key: 'terms', href: '#' },
+      { key: 'privacy', href: '#' },
+      { key: 'copyright', href: '#' },
     ],
   },
   {
-    title: '法律信息',
-    links: [
-      { label: '使用条款', href: '#' },
-      { label: '隐私政策', href: '#' },
-      { label: '版权声明', href: '#' },
-    ],
-  },
-  {
-    title: '资源',
-    links: [
-      { label: '开发者文档', href: '#' },
-      { label: '技术博客', href: '#' },
-      { label: '常见问题', href: '#' },
-    ],
+    title: 'languages',
+    links: Object.entries(localesMap).map(([locale, name]) => ({
+      label: name,
+      href: `/${locale}`,
+    })),
   },
 ];
 
 export default function Footer() {
+  const t = useTranslations('footer');
+
   return (
     <footer className="border-t bg-muted/40">
       <div className="container mx-auto px-4 max-w-7xl py-12">
@@ -40,14 +50,22 @@ export default function Footer() {
               <span className="font-noto-serif font-bold text-xl">{siteConfig.name}</span>
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">
-              探索由 Google Veo3 模型生成的精彩视频内容，随时发现新奇与创意。
+              {t('description')}
             </p>
             <div className="mt-6 flex space-x-4">
-              <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+              <Link 
+                href="https://github.com/sing1ee/veo3-directory" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
                 <Github className="h-5 w-5" />
                 <span className="sr-only">GitHub</span>
               </Link>
-              <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+              <Link 
+                href="mailto:contact@veo3.directory"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
                 <Mail className="h-5 w-5" />
                 <span className="sr-only">Email</span>
               </Link>
@@ -56,26 +74,40 @@ export default function Footer() {
           
           {footerLinks.map((section) => (
             <div key={section.title}>
-              <h3 className="font-medium">{section.title}</h3>
-              <ul className="mt-4 space-y-2">
-                {section.links.map((link) => (
-                  <li key={link.label}>
+              <h3 className="font-medium">{t(`${section.title}.title`)}</h3>
+              {section.title === 'languages' ? (
+                <div className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2">
+                  {(section.links as LanguageLink[]).map((link) => (
                     <Link 
+                      key={link.label}
                       href={link.href}
                       className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                     >
                       {link.label}
                     </Link>
-                  </li>
-                ))}
-              </ul>
+                  ))}
+                </div>
+              ) : (
+                <ul className="mt-4 space-y-2">
+                  {(section.links as LegalLink[]).map((link) => (
+                    <li key={link.key}>
+                      <Link 
+                        href={link.href}
+                        className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                      >
+                        {t(`${section.title}.${link.key}`)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
           ))}
         </div>
         
         <div className="mt-12 pt-6 border-t border-border/60">
           <p className="text-sm text-muted-foreground text-center">
-            © {new Date().getFullYear()} Veo3 视频聚合平台. 保留所有权利.
+            {t('copyright', { year: new Date().getFullYear() })}
           </p>
         </div>
       </div>

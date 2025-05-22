@@ -71,5 +71,18 @@
     "theme": "主题",
     "light": "亮色",
     "dark": "暗色"
+  },
+  "footer": {
+    "description": "探索由 Google Veo 3 模型生成的精彩视频内容，随时发现新奇与创意。",
+    "legal": {
+      "title": "法律信息",
+      "terms": "使用条款",
+      "privacy": "隐私政策",
+      "copyright": "版权声明"
+    },
+    "languages": {
+      "title": "语言"
+    },
+    "copyright": "© {year} Veo 3 视频聚合平台. 保留所有权利."
   }
 }
