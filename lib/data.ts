@@ -282,12 +282,82 @@ export const videos: Video[] = [
       avatarUrl: 'https://pbs.twimg.com/profile_images/1846614433381949441/7KcA-eG-_bigger.jpg'
     }
   },
+  {
+    id: '21',
+    title: 'Bigfoot vloggin',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925193976132296704/vid/avc1/1280x720/Ua1NMZo6-sycwjZH.mp4',
+    duration: 8,
+    views: 178000,
+    likes: 1778,
+    createdAt: '2025-05-21T10:16:00Z',
+    author: {
+      id: 'a21',
+      name: 'MattVidPro AI',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1841993687863070720/cuVW63Dx_bigger.jpg'
+    }
+  },
+  {
+    id: '22',
+    title: 'A giraffe pulls a wheelie on a dirt bike in the streets of NYC',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925198864753287168/vid/avc1/1280x720/hlZi2mHoQlFHNv5G.mp4?tag=14',
+    duration: 8,
+    views: 37000,
+    likes: 179,
+    createdAt: '2025-05-21T22:36:00Z',
+    author: {
+      id: 'a22',
+      name: 'Nick Matarese',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1487942563701018626/mqPvTuYI_bigger.jpg'
+    }
+  },
+  {
+    id: '23',
+    title: 'A horse walks into a bar',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925004646805839873/vid/avc1/1280x720/TnMOecxfxCT3Fw2e.mp4',
+    duration: 8,
+    views: 283000,
+    likes: 1297,
+    createdAt: '2025-05-21T09:44:00Z',
+    author: {
+      id: 'a23',
+      name: 'Boji',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1307078687012073472/Z9Ce6rIZ_bigger.jpg'
+    }
+  },
+  {
+    id: '24',
+    title: 'In other languages',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924920654949974017/vid/avc1/1280x720/UwTQy5m8mMRaKf4a.mp4',
+    duration: 8,
+    views: 224000,
+    likes: 685,
+    createdAt: '2025-05-21T04:24:00Z',
+    author: {
+      id: 'a24',
+      name: 'Aleksander Holynski',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1829359026901049344/yMR3I0xI_bigger.jpg'
+    }
+  },
+  {
+    id: '25',
+    title: 'Hollywood level VFX',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924994628547444736/vid/avc1/1280x720/s4FSxuIXcgl33lT5.mp4',
+    duration: 8,
+    views: 229000,
+    likes: 489,
+    createdAt: '2025-05-21T09:06:00Z',
+    author: {
+      id: 'a25',
+      name: 'Mentor',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1920740155641790464/LhL2skzF_bigger.jpg'
+    }
+  },
 ];
 
 // Mock statistics
 export const videoStats: VideoStats = {
-  totalVideos: 20,
-  newTodayVideos: 20,
+  totalVideos: 25,
+  newTodayVideos: 15,
   lastUpdated: '10 minutes ago' // This will be "just now"
 };
 
