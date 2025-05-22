@@ -3,12 +3,11 @@
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { motion } from '@/lib/motion';
-import { formatViewCount, formatDuration, generateThumbnail } from '@/lib/utils';
+import { formatViewCount, formatDuration } from '@/lib/utils';
 import { Play, Calendar, ThumbsUp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import type { Video } from '@/types/video';
-import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 
 type FeaturedVideoProps = {
@@ -17,16 +16,6 @@ type FeaturedVideoProps = {
 
 export default function FeaturedVideo({ video }: FeaturedVideoProps) {
   const t = useTranslations('featuredVideo');
-  const [thumbnailUrl, setThumbnailUrl] = useState<string>('');
-  
-  useEffect(() => {
-    const generateThumb = async () => {
-      const url = await generateThumbnail(video.title, video.author.name, video.videoUrl);
-      setThumbnailUrl(url);
-    };
-    
-    generateThumb();
-  }, [video.title, video.author.name, video.videoUrl]);
 
   const createdDate = new Date(video.createdAt).toLocaleDateString('zh-CN', {
     year: 'numeric',
@@ -95,9 +84,9 @@ export default function FeaturedVideo({ video }: FeaturedVideoProps) {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="relative aspect-video rounded-xl overflow-hidden group"
           >
-            {thumbnailUrl && (
+            {(
               <Image
-                src={thumbnailUrl}
+                src={`/thumbnails/${video.id}.png`}
                 alt={video.title}
                 fill
                 priority

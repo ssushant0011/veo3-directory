@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useRouter } from '@/i18n/navigation';
 import { motion, AnimatePresence } from '@/lib/motion';
-import { formatViewCount, generateThumbnail } from '@/lib/utils';
+import { formatViewCount } from '@/lib/utils';
 import { ChevronUp, ChevronDown, Calendar, ThumbsUp, User } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
@@ -26,7 +26,6 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
   const [swiping, setSwiping] = useState(false);
   const [swipeDirection, setSwipeDirection] = useState<'up' | 'down' | null>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [thumbnailUrl, setThumbnailUrl] = useState<string>('');
   const videoRef = useRef<HTMLVideoElement>(null);
   
   // Set up related videos and current video index
@@ -48,19 +47,6 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
       }
     };
   }, []);
-  
-  // Generate thumbnail for current video
-  useEffect(() => {
-    if (relatedVideos.length > 0 && currentIndex >= 0 && currentIndex < relatedVideos.length) {
-      const currentVideo = relatedVideos[currentIndex];
-      const generateThumb = async () => {
-        const url = await generateThumbnail(currentVideo.title, currentVideo.author.name, currentVideo.videoUrl);
-        setThumbnailUrl(url);
-      };
-      
-      generateThumb();
-    }
-  }, [relatedVideos, currentIndex]);
   
   // Handle URL changes when navigating videos
   useEffect(() => {
@@ -163,7 +149,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
             <video
               ref={videoRef}
               src={currentVideo.videoUrl}
-              poster={thumbnailUrl}
+              poster={`/thumbnails/${currentVideo.id}.png`}
               controls
               autoPlay
               playsInline

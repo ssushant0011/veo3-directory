@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { motion } from '@/lib/motion';
-import { formatViewCount, formatDuration, generateThumbnail } from '@/lib/utils';
+import { formatViewCount, formatDuration } from '@/lib/utils';
 import { Video, Play } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { cn } from '@/lib/utils';
@@ -22,16 +22,6 @@ export default function VideoCard({
   size = 'default' 
 }: VideoCardProps) {
   const [isHovered, setIsHovered] = useState(false);
-  const [thumbnailUrl, setThumbnailUrl] = useState<string>('');
-  
-  useEffect(() => {
-    const generateThumb = async () => {
-      const url = await generateThumbnail(video.title, video.author.name, video.videoUrl);
-      setThumbnailUrl(url);
-    };
-    
-    generateThumb();
-  }, [video.title, video.author.name, video.videoUrl]);
 
   return (
     <motion.div
@@ -47,9 +37,9 @@ export default function VideoCard({
     >
       <Link href={`/video/${video.id}`}>
         <div className="relative aspect-video overflow-hidden rounded-t-xl">
-          {thumbnailUrl && (
+          {(
             <Image
-              src={thumbnailUrl}
+              src={`/thumbnails/${video.id}.png`}
               alt={video.title}
               fill
               priority={priority}
