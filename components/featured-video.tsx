@@ -9,12 +9,14 @@ import { Button } from '@/components/ui/button';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import type { Video } from '@/types/video';
 import { useEffect, useState } from 'react';
+import { useTranslations } from 'next-intl';
 
 type FeaturedVideoProps = {
   video: Video;
 };
 
 export default function FeaturedVideo({ video }: FeaturedVideoProps) {
+  const t = useTranslations('featuredVideo');
   const [thumbnailUrl, setThumbnailUrl] = useState<string>('');
   
   useEffect(() => {
@@ -57,7 +59,7 @@ export default function FeaturedVideo({ video }: FeaturedVideoProps) {
               
               <div>
                 <p className="font-medium">{video.author.name}</p>
-                <p className="text-sm text-muted-foreground">创作者</p>
+                <p className="text-sm text-muted-foreground">{t('creator')}</p>
               </div>
             </div>
             
@@ -69,11 +71,11 @@ export default function FeaturedVideo({ video }: FeaturedVideoProps) {
               
               <div className="flex items-center space-x-1">
                 <ThumbsUp className="h-4 w-4" />
-                <span>{video.likes.toLocaleString()} 喜欢</span>
+                <span>{video.likes.toLocaleString()} {t('likes')}</span>
               </div>
               
               <div>
-                <span>{formatViewCount(video.views)}</span>
+                <span>{formatViewCount(video.views)} {t('views')}</span>
               </div>
             </div>
             
@@ -81,7 +83,7 @@ export default function FeaturedVideo({ video }: FeaturedVideoProps) {
               <Link href={`/video/${video.id}`}>
                 <Button size="lg" className="rounded-full gap-2">
                   <Play className="h-5 w-5 fill-current" /> 
-                  立即观看
+                  {t('watchNow')}
                 </Button>
               </Link>
             </div>

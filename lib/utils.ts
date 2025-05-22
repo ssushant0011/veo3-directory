@@ -8,11 +8,11 @@ export function cn(...inputs: ClassValue[]) {
 // Format view counts in a readable way
 export function formatViewCount(count: number): string {
   if (count >= 1000000) {
-    return `${(count / 1000000).toFixed(1)}M 次观看`;
+    return `${(count / 1000000).toFixed(1)}M `;
   } else if (count >= 1000) {
-    return `${(count / 1000).toFixed(1)}K 次观看`;
+    return `${(count / 1000).toFixed(1)}K `;
   } else {
-    return `${count} 次观看`;
+    return `${count} `;
   }
 }
 

@@ -16,5 +16,11 @@
     "totalVideos": "Total Videos",
     "newTodayVideos": "New Today",
     "lastUpdated": "Last Updated"
+  },
+  "featuredVideo": {
+    "creator": "Creator",
+    "likes": "Likes",
+    "views": "Views",
+    "watchNow": "Watch Now"
   }
 }

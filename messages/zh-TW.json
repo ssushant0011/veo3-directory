@@ -16,5 +16,11 @@
     "totalVideos": "視頻總數",
     "newTodayVideos": "今日新增",
     "lastUpdated": "最近更新"
+  },
+  "featuredVideo": {
+    "creator": "創作者",
+    "likes": "喜歡",
+    "views": "次觀看",
+    "watchNow": "立即觀看"
   }
 }
