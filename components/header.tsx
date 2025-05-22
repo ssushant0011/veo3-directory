@@ -8,28 +8,19 @@ import {
   Video, 
   Moon, 
   Sun, 
-  Globe, 
   Menu, 
   X 
 } from 'lucide-react';
-import { 
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
+import { siteConfig } from '@/config/site';
+import { useTranslations } from 'next-intl';
+import LocaleSwitcher from './locale-switcher';
 
-const languages = [
-  { code: 'zh-CN', name: '中文' },
-  { code: 'en', name: 'English' },
-  { code: 'ja', name: '日本語' },
-];
 
 export default function Header() {
+  const t = useTranslations('header');
   const { theme, setTheme } = useTheme();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [currentLang, setCurrentLang] = useState('zh-CN');
   
   useEffect(() => {
     const handleScroll = () => {
@@ -44,10 +35,6 @@ export default function Header() {
     setMobileMenuOpen(!mobileMenuOpen);
   };
 
-  const changeLang = (code: string) => {
-    setCurrentLang(code);
-  };
-
   return (
     <header className={`fixed w-full top-0 z-40 transition-all duration-300 ${
       isScrolled 
@@ -57,29 +44,11 @@ export default function Header() {
       <div className="container mx-auto px-4 max-w-7xl flex items-center justify-between">
         <Link href="/" className="flex items-center space-x-2">
           <Video className="h-6 w-6 text-primary" />
-          <span className="font-noto-serif font-bold text-xl">Veo3</span>
+          <span className="font-noto-serif font-bold text-xl">{siteConfig.name}</span>
         </Link>
         
         <div className="hidden md:flex items-center space-x-4">
-          <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon" className="rounded-full">
-                <Globe className="h-5 w-5" />
-                <span className="sr-only">Language</span>
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
-              {languages.map((lang) => (
-                <DropdownMenuItem 
-                  key={lang.code}
-                  onClick={() => changeLang(lang.code)}
-                  className={currentLang === lang.code ? "bg-accent" : ""}
-                >
-                  {lang.name}
-                </DropdownMenuItem>
-              ))}
-            </DropdownMenuContent>
-          </DropdownMenu>
+          <LocaleSwitcher />
           
           <Button
             variant="ghost"
@@ -89,7 +58,7 @@ export default function Header() {
           >
             <Sun className="h-5 w-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
             <Moon className="absolute h-5 w-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
-            <span className="sr-only">Toggle theme</span>
+            <span className="sr-only">{t("toggleTheme")}</span>
           </Button>
         </div>
         
@@ -110,7 +79,7 @@ export default function Header() {
             <div className="flex justify-between items-center">
               <Link href="/" className="flex items-center space-x-2">
                 <Video className="h-6 w-6 text-primary" />
-                <span className="font-noto-serif font-bold text-xl">Veo3</span>
+                <span className="font-noto-serif font-bold text-xl">{siteConfig.name}</span>
               </Link>
               <Button
                 variant="ghost"
@@ -123,21 +92,12 @@ export default function Header() {
             
             <div className="mt-10 flex flex-col space-y-6">
               <div className="space-y-4">
-                <h3 className="font-medium text-muted-foreground">语言</h3>
-                {languages.map((lang) => (
-                  <Button
-                    key={lang.code}
-                    variant={currentLang === lang.code ? "default" : "ghost"}
-                    className="w-full justify-start"
-                    onClick={() => changeLang(lang.code)}
-                  >
-                    {lang.name}
-                  </Button>
-                ))}
+                <h3 className="font-medium text-muted-foreground">{t("language")}</h3>
+                <LocaleSwitcher />
               </div>
               
               <div>
-                <h3 className="font-medium text-muted-foreground mb-4">主题</h3>
+                <h3 className="font-medium text-muted-foreground mb-4">{t("theme")}</h3>
                 <div className="flex space-x-2">
                   <Button
                     variant={theme === "light" ? "default" : "outline"}
@@ -145,7 +105,7 @@ export default function Header() {
                     className="flex-1"
                   >
                     <Sun className="h-5 w-5 mr-2" />
-                    亮色
+                    {t("light")}
                   </Button>
                   
                   <Button
@@ -154,7 +114,7 @@ export default function Header() {
                     className="flex-1"
                   >
                     <Moon className="h-5 w-5 mr-2" />
-                    暗色
+                    {t("dark")}
                   </Button>
                 </div>
               </div>

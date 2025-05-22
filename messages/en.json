@@ -60,5 +60,12 @@
         "answer": "Veo 3 is not just a cool AI tool, it truly revolutionizes the rules of video creation. It allows ordinary creators to gain the capabilities previously only available to those with expensive equipment and professional studios. By simply describing their ideas, creators can transform them into beautiful video content, significantly reducing the barriers to video creation."
       }
     ]
+  },
+  "header": {
+    "toggleTheme": "Toggle Theme",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark"
   }
 }

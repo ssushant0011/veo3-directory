@@ -1,3 +1,4 @@
+import { siteConfig } from '@/config/site';
 import { Link } from '@/i18n/navigation';
 import { Video, Github, Mail } from 'lucide-react';
 
@@ -36,7 +37,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="flex items-center space-x-2">
               <Video className="h-6 w-6 text-primary" />
-              <span className="font-noto-serif font-bold text-xl">Veo3</span>
+              <span className="font-noto-serif font-bold text-xl">{siteConfig.name}</span>
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">
               探索由 Google Veo3 模型生成的精彩视频内容，随时发现新奇与创意。

@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: 'Veo3.Directory',
+  name: 'Veo 3 Directory',
   url: 'https://veo3.directory',
   
   ogImage: {
