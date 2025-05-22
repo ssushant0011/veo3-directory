@@ -6,7 +6,7 @@ export default function GoogleAnalytics() {
   return (
     <>
       <Script
-        src="https://www.googletagmanager.com/gtag/js?id=G-M3FZ00028B"
+        src="https://www.googletagmanager.com/gtag/js?id=G-83RZDBXW08"
         strategy="afterInteractive"
       />
       <Script id="google-analytics" strategy="afterInteractive">
@@ -14,7 +14,7 @@ export default function GoogleAnalytics() {
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-M3FZ00028B');
+          gtag('config', 'G-83RZDBXW08');
         `}
       </Script>
     </>

@@ -241,5 +241,8 @@
         "content": "Si tienes alguna pregunta sobre estos Términos de Servicio, contáctanos en contact@veo3.directory."
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "Cambiar Idioma"
   }
 }

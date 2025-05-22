@@ -241,5 +241,8 @@
         "content": "Si vous avez des questions concernant ces Conditions d'Utilisation, veuillez nous contacter à contact@veo3.directory."
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "Changer de Langue"
   }
 }

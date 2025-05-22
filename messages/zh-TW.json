@@ -245,5 +245,8 @@
         "content": "如果您對這些服務條款有任何疑問，請通過 contact@veo3.directory 聯繫我們。"
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "切換語言"
   }
 }

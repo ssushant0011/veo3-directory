@@ -241,5 +241,8 @@
         "content": "이러한 이용약관에 대해 질문이 있으시면 contact@veo3.directory로 연락해 주세요."
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "언어 변경"
   }
 }

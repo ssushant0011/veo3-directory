@@ -241,5 +241,8 @@
         "content": "Se você tiver dúvidas sobre estes termos de uso, entre em contato conosco em contact@veo3.directory."
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "Mudar Idioma"
   }
 }

@@ -241,5 +241,8 @@
         "content": "これらの利用規約についてご質問がある場合は、contact@veo3.directoryまでご連絡ください。"
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "言語切替"
   }
 }

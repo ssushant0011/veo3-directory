@@ -241,5 +241,8 @@
         "content": "إذا كان لديك أي أسئلة حول شروط الخدمة هذه، يرجى الاتصال بنا على contact@veo3.directory."
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "تغيير اللغة"
   }
 }

@@ -241,5 +241,8 @@
         "content": "Wenn Sie Fragen zu diesen Nutzungsbedingungen haben, kontaktieren Sie uns bitte unter contact@veo3.directory."
       }
     }
+  },
+  "navigation": {
+    "changeLanguage": "Sprache wechseln"
   }
 }
