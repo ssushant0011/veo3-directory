@@ -6,6 +6,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 基础路由
   const routes = [
     '',
+    '/terms',
+    '/privacy',
+    '/copyright',
   ].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),

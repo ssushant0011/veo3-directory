@@ -1,62 +1,127 @@
+import { siteConfig } from "@/config/site";
 import { Metadata } from "next"
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description: "Privacy Policy for VEO3.Directory",
+export async function generateMetadata({ params: { locale } }: { params: { locale: 'en' | 'zh' } }): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: 'privacy' });
+
+  const title = t('metadata.title');
+  const description = t('metadata.description');
+  const ogTitle = t('metadata.ogTitle') || title;
+  const ogDescription = t('metadata.ogDescription') || description;
+  const twitterTitle = t('metadata.twitterTitle') || title;
+  const twitterDescription = t('metadata.twitterDescription') || description;
+
+  return {
+    metadataBase: new URL(siteConfig.url),
+    title,
+    description,
+    icons: {  
+      icon: siteConfig.favicon,
+    },
+    alternates: {
+      canonical: locale === 'en' ? '/privacy' : `/${locale}/privacy`,
+      languages: {
+        'en': '/privacy',
+        'zh': '/zh/privacy',
+        'zh-TW': '/zh-TW/privacy',
+        'ja': '/ja/privacy',
+        'ru': '/ru/privacy',
+        'pt': '/pt/privacy',  
+        'es': '/es/privacy',
+        'ko': '/ko/privacy',
+        'ar': '/ar/privacy',
+        'hi': '/hi/privacy',
+        'fr': '/fr/privacy',
+        'de': '/de/privacy',
+      },
+    },
+    openGraph: {
+      title: ogTitle,
+      description: ogDescription,
+      url: `${siteConfig.url}/privacy`,
+      siteName: siteConfig.name,
+      locale: locale === 'en' ? 'en_US' : 'zh_CN',
+      type: 'website',
+      images: [
+        {
+          url: siteConfig.ogImage.veo3,
+          width: 1200,
+          height: 630,
+          alt: ogTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: twitterTitle,
+      description: twitterDescription,
+      images: [
+        {
+          url: siteConfig.ogImage.veo3,
+          width: 1200,
+          height: 630,
+          alt: ogTitle,
+        },
+      ],
+    },
+  };
 }
 
-export default function PrivacyPage() {
+export default async function PrivacyPage({ params: { locale } }: { params: { locale: 'en' | 'zh' } }) {
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'privacy' });
+  
   return (
     <div className="container mx-auto px-4 py-8 max-w-4xl">
-      <h1 className="text-3xl font-bold mb-6">Privacy Policy</h1>
+      <h1 className="text-3xl font-bold mb-6">{t('title')}</h1>
       
       <div className="prose prose-lg">
-        <p className="mb-4">Last updated: {new Date().toLocaleDateString()}</p>
+        <p className="mb-4">{t('lastUpdated', { date: new Date().toLocaleDateString() })}</p>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">1. Information We Collect</h2>
-          <p>We collect information that you provide directly to us, including but not limited to your name, email address, and any other information you choose to provide.</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.information.title')}</h2>
+          <p>{t('sections.information.content')}</p>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">2. How We Use Your Information</h2>
-          <p>We use the information we collect to:</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.usage.title')}</h2>
+          <p>{t('sections.usage.content')}</p>
           <ul className="list-disc pl-6 mt-2">
-            <li>Provide, maintain, and improve our services</li>
-            <li>Process and complete transactions</li>
-            <li>Send you technical notices and support messages</li>
-            <li>Communicate with you about products, services, and events</li>
+            {t.raw('sections.usage.items').map((item: string, index: number) => (
+              <li key={index}>{item}</li>
+            ))}
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">3. Information Sharing</h2>
-          <p>We do not share your personal information with third parties except as described in this privacy policy.</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.sharing.title')}</h2>
+          <p>{t('sections.sharing.content')}</p>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">4. Data Security</h2>
-          <p>We take reasonable measures to help protect your personal information from loss, theft, misuse, unauthorized access, disclosure, alteration, and destruction.</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.security.title')}</h2>
+          <p>{t('sections.security.content')}</p>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">5. Cookies</h2>
-          <p>We use cookies and similar tracking technologies to track activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent.</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.cookies.title')}</h2>
+          <p>{t('sections.cookies.content')}</p>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">6. Your Rights</h2>
-          <p>You have the right to access, update, or delete your personal information. You can also object to our processing of your personal information.</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.rights.title')}</h2>
+          <p>{t('sections.rights.content')}</p>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">7. Changes to This Policy</h2>
-          <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.changes.title')}</h2>
+          <p>{t('sections.changes.content')}</p>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">8. Contact Us</h2>
-          <p>If you have any questions about this Privacy Policy, please contact us at contact@veo3.directory.</p>
+          <h2 className="text-2xl font-semibold mb-4">{t('sections.contact.title')}</h2>
+          <p>{t('sections.contact.content')}</p>
         </section>
       </div>
     </div>

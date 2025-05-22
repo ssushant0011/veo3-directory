@@ -16,6 +16,9 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     metadataBase: new URL(siteConfig.url),
     title,
     description,
+    icons: {  
+      icon: siteConfig.favicon,
+    },
     alternates: {
       canonical: locale === 'en' ? '/copyright' : `/${locale}/copyright`,
       languages: {

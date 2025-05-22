@@ -143,5 +143,103 @@
         "content": "If you have any questions about this Copyright Notice, please contact us at contact@veo3.directory."
       }
     }
+  },
+  "privacy": {
+    "metadata": {
+      "title": "Privacy Policy - Veo3.Directory",
+      "description": "Learn about how we collect, use, and protect your personal information.",
+      "ogTitle": "Privacy Policy - Veo3.Directory",
+      "ogDescription": "Learn about how we collect, use, and protect your personal information.",
+      "twitterTitle": "Privacy Policy - Veo3.Directory",
+      "twitterDescription": "Learn about how we collect, use, and protect your personal information."
+    },
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: {date}",
+    "sections": {
+      "information": {
+        "title": "1. Information We Collect",
+        "content": "We collect information that you provide directly to us, including but not limited to your name, email address, and any other information you choose to provide."
+      },
+      "usage": {
+        "title": "2. How We Use Your Information",
+        "content": "We use the information we collect to:",
+        "items": [
+          "Provide, maintain, and improve our services",
+          "Process and complete transactions",
+          "Send you technical notices and support messages",
+          "Communicate with you about products, services, and events"
+        ]
+      },
+      "sharing": {
+        "title": "3. Information Sharing",
+        "content": "We do not share your personal information with third parties except as described in this privacy policy."
+      },
+      "security": {
+        "title": "4. Data Security",
+        "content": "We take reasonable measures to help protect your personal information from loss, theft, misuse, unauthorized access, disclosure, alteration, and destruction."
+      },
+      "cookies": {
+        "title": "5. Cookies",
+        "content": "We use cookies and similar tracking technologies to track activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
+      },
+      "rights": {
+        "title": "6. Your Rights",
+        "content": "You have the right to access, update, or delete your personal information. You can also object to our processing of your personal information."
+      },
+      "changes": {
+        "title": "7. Changes to This Policy",
+        "content": "We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page."
+      },
+      "contact": {
+        "title": "8. Contact Us",
+        "content": "If you have any questions about this Privacy Policy, please contact us at contact@veo3.directory."
+      }
+    }
+  },
+  "terms": {
+    "metadata": {
+      "title": "Terms of Service - Veo3.Directory",
+      "description": "Learn about our terms of service and the rules for using our platform.",
+      "ogTitle": "Terms of Service - Veo3.Directory",
+      "ogDescription": "Learn about our terms of service and the rules for using our platform.",
+      "twitterTitle": "Terms of Service - Veo3.Directory",
+      "twitterDescription": "Learn about our terms of service and the rules for using our platform."
+    },
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: {date}",
+    "sections": {
+      "acceptance": {
+        "title": "1. Acceptance of Terms",
+        "content": "By accessing and using VEO3.Directory, you accept and agree to be bound by the terms and provision of this agreement."
+      },
+      "license": {
+        "title": "2. Use License",
+        "content": "Permission is granted to temporarily access the materials (information or software) on VEO3.Directory for personal, non-commercial transitory viewing only."
+      },
+      "disclaimer": {
+        "title": "3. Disclaimer",
+        "content": "The materials on VEO3.Directory are provided on an 'as is' basis. VEO3.Directory makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights."
+      },
+      "limitations": {
+        "title": "4. Limitations",
+        "content": "In no event shall VEO3.Directory or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on VEO3.Directory."
+      },
+      "revisions": {
+        "title": "5. Revisions and Errata",
+        "content": "The materials appearing on VEO3.Directory could include technical, typographical, or photographic errors. VEO3.Directory does not warrant that any of the materials on its website are accurate, complete or current."
+      },
+      "links": {
+        "title": "6. Links",
+        "content": "VEO3.Directory has not reviewed all of the sites linked to its website and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by VEO3.Directory of the site."
+      },
+      "modifications": {
+        "title": "7. Modifications",
+        "content": "VEO3.Directory may revise these terms of service for its website at any time without notice. By using this website you are agreeing to be bound by the then current version of these terms of service."
+      },
+      "contact": {
+        "title": "8. Contact Information",
+        "content": "If you have any questions about these Terms of Service, please contact us at contact@veo3.directory."
+      }
+    }
   }
 }
