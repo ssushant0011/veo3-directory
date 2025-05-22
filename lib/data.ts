@@ -4,16 +4,16 @@ import { Video, VideoStats } from '@/types/video';
 export const videos: Video[] = [
   {
     id: '1',
-    title: 'Counter-Strike combat',
-    videoUrl: 'https://video.twimg.com/amplify_video/1925113495659728896/vid/avc1/1920x1080/M-k2g0-rTnUCoVfh.mp4',
-    duration: 62,
-    views: 14540000,
-    likes: 10000,
-    createdAt: '2025-05-21T17:00:00Z',
+    title: 'Look and sound of walking in snow',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924875499907538944/vid/avc1/1280x720/OH5kUk8A-JVE621X.mp4',
+    duration: 8,
+    views: 60000,
+    likes: 510,
+    createdAt: '2025-05-21T02:22:00Z',
     author: {
       id: 'a1',
-      name: 'Dave Clark',
-      avatarUrl: 'https://pbs.twimg.com/profile_images/1861572229462663171/uOKNu7TX_normal.jpg'
+      name: 'Google DeepMind',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_bigger.jpg'
     }
   },
   {
@@ -352,12 +352,250 @@ export const videos: Video[] = [
       avatarUrl: 'https://pbs.twimg.com/profile_images/1920740155641790464/LhL2skzF_bigger.jpg'
     }
   },
+  {
+    id: '26',
+    title: 'Armored vehicle hits sign',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925120614093721600/vid/avc1/1280x720/6Yr6hB3rdpHBrzf6.mp4',
+    duration: 8,
+    views: 41000,
+    likes: 284,
+    createdAt: '2025-05-21T17:26:00Z',
+    author: {
+      id: 'a26',
+      name: 'Rife',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1658074254758297600/EgsJvnek_bigger.jpg'
+    }
+  },
+  {
+    id: '27',
+    title: 'A man and a woman are sitting at the table talking',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924934361738313733/vid/avc1/1280x720/Dy-zbbx67Hyv3Fi5.mp4?tag=14',
+    duration: 8,
+    views: 412000,
+    likes: 1122,
+    createdAt: '2025-05-21T05:35:00Z',
+    author: {
+      id: 'a27',
+      name: 'MBZ',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/954727635720003584/uGX4dMPc_bigger.jpg'
+    }
+  },
+  {
+    id: '28',
+    title: 'Cutting A Felt Kiwi',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925396901425451008/vid/avc1/1280x720/XT3pSjGwkoqHwMfd.mp4',
+    duration: 8,
+    views: 9948,
+    likes: 105,
+    createdAt: '2025-05-21T11:43:00Z',
+    author: {
+      id: 'a28',
+      name: 'Mentor',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1920740155641790464/LhL2skzF_bigger.jpg'
+    }
+  },
+  {
+    id: '29',
+    title: 'Live action Ratatouille',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925221314035605504/vid/avc1/1280x720/STWKfcqJcdvko25U.mp4',
+    duration: 8,
+    views: 148000,
+    likes: 799,
+    createdAt: '2025-05-21T12:05:00Z',
+    author: {
+      id: 'a29',
+      name: 'Justine Moore',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1886921978269081600/3lv4xyfC_bigger.jpg'
+    }
+  },
+  {
+    id: '30',
+    title: 'Recipe for a vodka pasta right (minus the vodka)',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925039772667359232/vid/avc1/1280x720/giIFtH4nF080SjPN.mp4',
+    duration: 8,
+    views: 59000,
+    likes: 783,
+    createdAt: '2025-05-21T12:04:00Z',
+    author: {
+      id: 'a30',
+      name: 'Matt Shumer',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1490950574090571778/BtgOaqUP_bigger.jpg'
+    }
+  },
+  {
+    id: '31',
+    title: 'Two women walk towards the cliff by the seaside',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925212470823542784/vid/avc1/1280x720/g6QOEBM6OVTiq_t2.mp4',
+    duration: 8,
+    views: 54000,
+    likes: 643,
+    createdAt: '2025-05-21T23:53:00Z',
+    author: {
+      id: 'a31',
+      name: 'Fake History Hunter',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1576554860547395584/O_tovUze_bigger.jpg'
+    }
+  },
+  {
+    id: '32',
+    title: 'Counter-Strike combat',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925113495659728896/vid/avc1/1920x1080/M-k2g0-rTnUCoVfh.mp4',
+    duration: 62,
+    views: 14540000,
+    likes: 10000,
+    createdAt: '2025-05-21T17:00:00Z',
+    author: {
+      id: 'a32',
+      name: 'Dave Clark',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1861572229462663171/uOKNu7TX_normal.jpg'
+    }
+  },
+  {
+    id: '33',
+    title: 'A man is looking at a map and talking',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925216205066928129/vid/avc1/1280x720/rEHhuxUtdQaS96k1.mp4',
+    duration: 8,
+    views: 2769,
+    likes: 50,
+    createdAt: '2025-05-21T23:53:00Z',
+    author: {
+      id: 'a33',
+      name: 'Fake History Hunter',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1576554860547395584/O_tovUze_bigger.jpg'
+    }
+  },
+  {
+    id: '34',
+    title: 'A woman is playing the violin',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925217948198719488/vid/avc1/1280x720/6wJvAXoQ2-QPVbMY.mp4',
+    duration: 8,
+    views: 2534,
+    likes: 42,
+    createdAt: '2025-05-21T23:53:00Z',
+    author: {
+      id: 'a34',
+      name: 'Fake History Hunter',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1576554860547395584/O_tovUze_bigger.jpg'
+    }
+  },
+  {
+    id: '35',
+    title: 'Time for some Udon Noodles',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925671764815708160/vid/avc1/1270x720/rLsHOSsB74rldH3_.mp4',
+    duration: 8,
+    views: 397,
+    likes: 5,
+    createdAt: '2025-05-23T05:55:00Z',
+    author: {
+      id: 'a35',
+      name: 'Slime',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1925347689044045824/T1UTaRKH_bigger.jpg'
+    }
+  },
+  {
+    id: '36',
+    title: 'Fakemon battles',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925178425779597312/vid/avc1/1280x720/SJbhD2H6i-QghTuQ.mp4',
+    duration: 8,
+    views: 1096,
+    likes: 6,
+    createdAt: '2025-05-21T21:15:00Z',
+    author: {
+      id: 'a36',
+      name: 'Magus Wazir',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1871019742359597056/chscn_on_bigger.png'
+    }
+  },
+  {
+    id: '37',
+    title: 'A British knight playing game against a Viking warrior',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925001882751152128/vid/avc1/1280x720/1j_PT0U-jDZrKziL.mp4',
+    duration: 8,
+    views: 15000,
+    likes: 58,
+    createdAt: '2025-05-21T09:33:00Z',
+    author: {
+      id: 'a37',
+      name: 'WildPaul',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1653800147451621378/b41xBNCF_bigger.jpg'
+    }
+  },
+  {
+    id: '38',
+    title: 'Asmr creator typing on a noisy keyboard',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925045321308237824/vid/avc1/1280x720/mxHjn1AXJHOc2Unt.mp4',
+    duration: 8,
+    views: 465000,
+    likes: 566,
+    createdAt: '2025-05-21T12:28:00Z',
+    author: {
+      id: 'a38',
+      name: 'Justine Moore',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1886921978269081600/3lv4xyfC_bigger.jpg'
+    }
+  },
+  {
+    id: '39',
+    title: 'Pelican riding a bicycle',
+    videoUrl: 'https://video.twimg.com/amplify_video/1925332520733655040/vid/avc1/1280x720/Hm-w0CIZy28tef15.mp4',
+    duration: 8,
+    views: 1548,
+    likes: 10,
+    createdAt: '2025-05-22T07:31:00Z',
+    author: {
+      id: 'a39',
+      name: 'Alexander Chen',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1155206337/3646787986_a8a07ce5d2_o_600px_bigger.jpg'
+    }
+  },
+  {
+    id: '40',
+    title: 'A person walks inside of an incredible futuristic city',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924982122504462336/vid/avc1/1280x720/rISMYpZQv-5XOuI8.mp4?tag=14',
+    duration: 8,
+    views: 1494000,
+    likes: 371,
+    createdAt: '2025-05-21T08:14:00Z',
+    author: {
+      id: 'a40',
+      name: 'Hernan Moraldo',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/469964600624939008/QtMG_xI1_bigger.jpeg'
+    }
+  },
+  {
+    id: '41',
+    title: 'The noise and movement of water',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924875500754776064/vid/avc1/1280x720/KGLpexiN9fpgj0ML.mp4',
+    duration: 8,
+    views: 60000,
+    likes: 510,
+    createdAt: '2025-05-21T02:22:00Z',
+    author: {
+      id: 'a41',
+      name: 'Google DeepMind',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_bigger.jpg'
+    }
+  },
+  {
+    id: '42',
+    title: 'A man talking to a little yellow duck',
+    videoUrl: 'https://video.twimg.com/amplify_video/1924875499903373312/vid/avc1/1280x720/nHNJUVp6QCi8JOy7.mp4',
+    duration: 8,
+    views: 60000,
+    likes: 510,
+    createdAt: '2025-05-21T02:22:00Z',
+    author: {
+      id: 'a42',
+      name: 'Google DeepMind',
+      avatarUrl: 'https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_bigger.jpg'
+    }
+  },
 ];
 
 // Mock statistics
 export const videoStats: VideoStats = {
-  totalVideos: 25,
-  newTodayVideos: 15,
+  totalVideos: 42,
+  newTodayVideos: 16,
   lastUpdated: '10 minutes ago' // This will be "just now"
 };
 
