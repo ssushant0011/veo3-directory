@@ -84,5 +84,14 @@
       "title": "語言"
     },
     "copyright": "© {year} Veo 3 視頻聚合平台. 保留所有權利."
+  },
+  "videoPlayer": {
+    "loading": "加載中...",
+    "previousVideo": "上一個視頻",
+    "nextVideo": "下一個視頻",
+    "creator": "創作者",
+    "likes": "喜歡",
+    "views": "次觀看",
+    "swipeToSwitch": "上下滑動切換視頻"
   }
 }

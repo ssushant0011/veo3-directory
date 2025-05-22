@@ -9,12 +9,14 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { getVideoById, getRelatedVideos } from '@/lib/data';
 import type { Video } from '@/types/video';
+import { useTranslations } from 'next-intl';
 
 type VideoPlayerProps = {
   videoId: string;
 };
 
 export default function VideoPlayer({ videoId }: VideoPlayerProps) {
+  const t = useTranslations('videoPlayer');
   const router = useRouter();
   const containerRef = useRef<HTMLDivElement>(null);
   const [video, setVideo] = useState<Video | undefined>(getVideoById(videoId));
@@ -123,7 +125,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
   };
   
   if (!video || relatedVideos.length === 0) {
-    return <div className="container py-20">加载中...</div>;
+    return <div className="container py-20">{t('loading')}</div>;
   }
   
   const currentVideo = relatedVideos[currentIndex];
@@ -174,7 +176,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
                     className="rounded-full"
                   >
                     <ChevronUp className="h-4 w-4" />
-                    <span className="sr-only">上一个视频</span>
+                    <span className="sr-only">{t('previousVideo')}</span>
                   </Button>
                   
                   <Button
@@ -185,7 +187,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
                     className="rounded-full"
                   >
                     <ChevronDown className="h-4 w-4" />
-                    <span className="sr-only">下一个视频</span>
+                    <span className="sr-only">{t('nextVideo')}</span>
                   </Button>
                 </div>
               </div>
@@ -198,7 +200,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
                 
                 <div>
                   <p className="font-medium">{currentVideo.author.name}</p>
-                  <p className="text-sm text-muted-foreground">创作者</p>
+                  <p className="text-sm text-muted-foreground">{t('creator')}</p>
                 </div>
               </div>
               
@@ -210,11 +212,11 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
                 
                 <div className="flex items-center space-x-1">
                   <ThumbsUp className="h-4 w-4" />
-                  <span>{currentVideo.likes.toLocaleString()} 喜欢</span>
+                  <span>{currentVideo.likes.toLocaleString()} {t('likes')}</span>
                 </div>
                 
                 <div>
-                  <span>{formatViewCount(currentVideo.views)}</span>
+                  <span>{formatViewCount(currentVideo.views)} {t('views')}</span>
                 </div>
               </div>
             </div>
@@ -237,7 +239,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
       
       {/* Navigation hint */}
       <div className="fixed bottom-4 left-1/2 transform -translate-x-1/2 bg-background/80 backdrop-blur-sm px-4 py-2 rounded-full shadow-lg text-sm text-muted-foreground">
-        <span>上下滑动切换视频</span>
+        <span>{t('swipeToSwitch')}</span>
       </div>
     </div>
   );

@@ -80,5 +80,14 @@
       "title": "Languages"
     },
     "copyright": "© {year} Veo 3 Video Aggregation Platform. All rights reserved."
+  },
+  "videoPlayer": {
+    "loading": "Loading...",
+    "previousVideo": "Previous Video",
+    "nextVideo": "Next Video",
+    "creator": "Creator",
+    "likes": "Likes",
+    "views": "Views",
+    "swipeToSwitch": "Swipe to switch videos"
   }
 }
