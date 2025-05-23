@@ -7,15 +7,17 @@ import { formatViewCount } from '@/lib/utils';
 import { ChevronUp, ChevronDown, Calendar, ThumbsUp, User } from 'lucide-react';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
-import { getVideoById, getRelatedVideos } from '@/lib/data';
+import { getVideoById, videos } from '@/lib/data';
 import type { Video } from '@/types/video';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { localeDatesMap } from '@/i18n/routing';
 
 type VideoPlayerProps = {
   videoId: string;
 };
 
 export default function VideoPlayer({ videoId }: VideoPlayerProps) {
+  const locale = useLocale();
   const t = useTranslations('videoPlayer');
   const router = useRouter();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -31,9 +33,8 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
   // Set up related videos and current video index
   useEffect(() => {
     if (video) {
-      const allVideos = [video, ...getRelatedVideos(video.id)];
-      setRelatedVideos(allVideos);
-      setCurrentIndex(0);
+      setRelatedVideos(videos);
+      setCurrentIndex(videos.findIndex(v => v.id === videoId));
     }
   }, [video, videoId]);
   
@@ -60,7 +61,7 @@ export default function VideoPlayer({ videoId }: VideoPlayerProps) {
   
   // Format date
   const formatDate = (dateString: string) => {
-    return new Date(dateString).toLocaleDateString('zh-CN', {
+    return new Date(dateString).toLocaleDateString(localeDatesMap[locale as keyof typeof localeDatesMap], {
       year: 'numeric',
       month: 'long',
       day: 'numeric'

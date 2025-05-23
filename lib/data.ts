@@ -605,8 +605,7 @@ export function getVideoById(id: string): Video | undefined {
 }
 
 // Get related videos (exclude current video and limit results)
-export function getRelatedVideos(currentVideoId: string, limit: number = 4): Video[] {
+export function getRelatedVideos(currentVideoId: string): Video[] {
   return videos
     .filter(video => video.id !== currentVideoId)
-    .slice(0, limit);
 }
